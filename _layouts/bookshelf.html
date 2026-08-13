@@ -1,0 +1,29 @@
+---
+layout: default
+bodyClass: "page-blog"
+---
+
+<div class="container pt-6 pb-6 pt-md-8 pb-md-8">
+  <div class="row justify-content-center">
+    <div class="col-12 col-md-9 col-lg-8">
+
+      <h1 class="title">{{ page.title }} <span class="count">({{ site.books.size }})</span></h1>
+
+      <ul class="listrecent">
+        {% for book in site.books %}
+        {% assign slug = book.relative_path | split: '/' | last | remove: '.md' %}
+        {% assign note = nil %}
+        {% for candidate in site.book_notes %}
+          {% assign candidate_slug = candidate.relative_path | split: '/' | last | remove: '.md' %}
+          {% if candidate_slug == slug %}{% assign note = candidate %}{% endif %}
+        {% endfor %}
+        <li class="postbox">
+          {% if note %}<a class="notes-tag" href="{{ note.url | relative_url }}">[notes]</a>{% endif %}
+          <a href="{{ book.link }}" target="_blank" rel="noopener">{{ book.title }}</a> by {{ book.author }}
+        </li>
+        {% endfor %}
+      </ul>
+
+    </div>
+  </div>
+</div>

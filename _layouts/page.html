@@ -1,14 +1,13 @@
 ---
 layout: default
+bodyClass: "page-basic"
 ---
 
-
-<section>
-    <div class="section-title">
-        <h2><span>{{ page.title }}</span></h2>
+<div class="container pt-6 pb-6 pt-md-8 pb-md-8">
+  <div class="row justify-content-center">
+    <div class="col-12 col-md-9 col-lg-8">
+      <h1 class="title">{{ page.title }}</h1>
+      <div class="content">{{ content }}</div>
     </div>
-
-    <div class="article-post">
-    {{content}}
-    </div>
-</section>
+  </div>
+</div>

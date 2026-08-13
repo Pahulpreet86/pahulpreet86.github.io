@@ -1,23 +1,26 @@
 ---
-title: "Tags"
 layout: default
+bodyClass: "page-blog"
 permalink: "/tags.html"
 ---
 
-<div class="row listrecent">
-{% for tag in site.tags %}
-<div class="section-title col-md-12 mt-4">
-<h2 id="{{ tag[0] | replace: " ","-" }}">Tag <span class="text-capitalize">{{ tag[0] }}</span></h2>
-</div>
-{% assign pages_list = tag[1] %}
-{% for post in pages_list %}
-{% if post.title != null %}
-{% if group == null or group == post.group %}
-{% include postbox.html %}
-{% endif %}
-{% endif %}
-{% endfor %}
-{% assign pages_list = nil %}
-{% assign group = nil %}
-{% endfor %}
+<div class="container pt-6 pb-6 pt-md-8 pb-md-8">
+  <div class="row justify-content-center">
+    <div class="col-12 col-md-9 col-lg-8">
+      {% assign sortedTags = site.tags | sort %}
+      {% for tag in sortedTags %}
+      <div class="section-title" id="{{ tag[0] | replace: ' ', '-' }}">
+        <h2>Tag: <span>{{ tag[0] }}</span></h2>
+      </div>
+      <ul class="listrecent">
+        {% assign pages_list = tag[1] %}
+        {% for post in pages_list %}
+        {% if post.title != null %}
+        {% include postbox.html %}
+        {% endif %}
+        {% endfor %}
+      </ul>
+      {% endfor %}
+    </div>
+  </div>
 </div>

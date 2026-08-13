@@ -1,0 +1,15 @@
+.section-title {
+  margin-bottom: 20px;
+  h1,
+  h2 {
+    font-size: 22px;
+    span {
+      color: $primary;
+    }
+  }
+}
+
+.section-heading {
+  margin-top: 30px;
+  margin-bottom: 10px;
+}

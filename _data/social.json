@@ -1,0 +1,22 @@
+[
+  {
+    "name": "GitHub",
+    "label": "GH",
+    "link": "https://github.com/pahulpreet86"
+  },
+  {
+    "name": "LinkedIn",
+    "label": "in",
+    "link": "https://www.linkedin.com/in/pahul-preet-singh-kohli/"
+  },
+  {
+    "name": "Email",
+    "label": "@",
+    "link": "mailto:pahulpreet86@gmail.com"
+  },
+  {
+    "name": "RSS",
+    "label": "RSS",
+    "link": "/feed.xml"
+  }
+]

@@ -1,0 +1,30 @@
+main:
+  - name: "Blogs"
+    url: "/"
+    weight: 1
+  - name: "Papershelf"
+    url: "/papershelf"
+    weight: 2
+  - name: "Bookshelf"
+    url: "/bookshelf"
+    weight: 3
+  # - name: "Categories"
+  #   url: "/categories"
+  #   weight: 4
+  - name: "About"
+    url: "/about"
+    weight: 5
+
+footer:
+  - name: "Blogs"
+    url: "/"
+    weight: 1
+  - name: "Papershelf"
+    url: "/papershelf"
+    weight: 2
+  - name: "Bookshelf"
+    url: "/bookshelf"
+    weight: 3
+  - name: "About"
+    url: "/about"
+    weight: 4

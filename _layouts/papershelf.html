@@ -1,0 +1,47 @@
+---
+layout: default
+bodyClass: "page-blog"
+---
+
+<div class="container pt-6 pb-6 pt-md-8 pb-md-8">
+  <div class="row justify-content-center">
+    <div class="col-12 col-md-9 col-lg-8">
+
+      <h1 class="title">{{ page.title }} <span class="count">({{ site.papers.size }})</span></h1>
+
+      {% assign research_papers = site.papers | where: 'type', 'research' %}
+      {% if research_papers.size > 0 %}
+      <h2 class="section-heading">Research work</h2>
+      <ul class="listrecent">
+        {% for paper in research_papers %}
+        <li class="postbox">
+          <a href="{{ paper.link }}" target="_blank" rel="noopener">{{ paper.title }}</a>
+        </li>
+        {% endfor %}
+      </ul>
+      {% endif %}
+
+      <h2 class="section-heading">Papers I read</h2>
+      <ul class="listrecent">
+        {% for paper in site.papers %}
+        {% unless paper.type == "research" %}
+        {% assign slug = paper.relative_path | split: '/' | last | remove: '.md' %}
+        {% assign note = nil %}
+        {% for candidate in site.paper_notes %}
+          {% assign candidate_slug = candidate.relative_path | split: '/' | last | remove: '.md' %}
+          {% if candidate_slug == slug %}{% assign note = candidate %}{% endif %}
+        {% endfor %}
+        <li class="postbox">
+          {% if note %}
+          <span class="postbox-date">{{ paper.date | date: "%b %d, %Y" }}</span> : <a href="{{ note.url | relative_url }}">Paper Notes - {{ paper.title }}</a>
+          {% else %}
+          <a href="{{ paper.link }}" target="_blank" rel="noopener">{{ paper.title }}</a>
+          {% endif %}
+        </li>
+        {% endunless %}
+        {% endfor %}
+      </ul>
+
+    </div>
+  </div>
+</div>

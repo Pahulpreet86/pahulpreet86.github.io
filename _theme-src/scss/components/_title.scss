@@ -1,0 +1,13 @@
+.title {
+  color: $black;
+  font-size: 48px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+  @include media-breakpoint-up(lg) {
+    font-size: 50px;
+  }
+  .count {
+    color: $steel;
+    font-size: 0.6em;
+  }
+}

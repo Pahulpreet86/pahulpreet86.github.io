@@ -1,0 +1,25 @@
+.social {
+  display: flex;
+  a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    margin-right: 8px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.15);
+    color: inherit;
+    font-size: 12px;
+    font-weight: bold;
+    text-decoration: none;
+    text-transform: uppercase;
+    &:hover {
+      opacity: 0.8;
+      text-decoration: none;
+    }
+    &:last-of-type {
+      margin-right: 0;
+    }
+  }
+}

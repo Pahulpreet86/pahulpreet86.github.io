@@ -1,0 +1,20 @@
+.logo {
+  display: flex;
+  align-items: center;
+}
+.logo-text {
+  display: block;
+  font-family: $font-family-heading;
+  font-size: 22px;
+  font-weight: 700;
+  color: $black;
+  text-decoration: none;
+  white-space: nowrap;
+  @include media-breakpoint-up(md) {
+    font-size: 26px;
+  }
+  &:hover {
+    color: $black;
+    text-decoration: none;
+  }
+}

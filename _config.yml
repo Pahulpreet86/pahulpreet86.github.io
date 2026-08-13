@@ -9,6 +9,33 @@ google_analytics: 'UA-133325355-1'
 include: ["_pages"]
 permalink: :title/
 
+# Bookshelf & Papershelf: drop a .md file into the folder to add a listing entry.
+# `books` and `papers` are listing data only (no page of their own). A file with the
+# same name in the matching *_notes collection auto-links as that entry's notes page.
+collections:
+  books:
+    output: false
+  book_notes:
+    output: true
+    permalink: /book-notes/:path/
+  papers:
+    output: false
+  paper_notes:
+    output: true
+    permalink: /paper-notes/:path/
+
+defaults:
+  - scope:
+      path: ""
+      type: "book_notes"
+    values:
+      layout: "note"
+  - scope:
+      path: ""
+      type: "paper_notes"
+    values:
+      layout: "note"
+
 # Authors
 authors:
   Pahul Preet Singh Kohli:
@@ -19,34 +46,14 @@ authors:
     description: "Data Analyst / Data Engineer, Building Data-Driven Applications"
 
 
-# Includes an icon in the footer for each username you enter
-footer-links:
-  dribbble:
-  email: pahulpreet86@gmail.com
-  facebook:
-  flickr:
-  github: pahulpreet86
-  instagram: 
-  pinterest:
-  linkedin: pahul-preet-singh-kohli
-  rss: # just type anything here for a working RSS icon
-  twitter: 
-  stackoverflow: # your stackoverflow profile, e.g. "users/50476/bart-kiers"
-  youtube: # channel/<your_long_string> or user/<user-name>
-  googleplus: # anything in your profile username that comes after plus.google.com/
-
-
-
-
 
 # Plugins
 plugins:
-  - jekyll-paginate
   - jekyll-sitemap
   - jekyll-feed
   - jekyll-seo-tag
   - jekyll-archives
-    
+
 # Archives
 jekyll-archives:
   enabled:
@@ -54,11 +61,7 @@ jekyll-archives:
   layout: archive
   permalinks:
     category: '/category/:name/'
-    
-# Pagination 
-paginate: 6
-paginate_path: /page:num/
-    
+
 # Other
 markdown: kramdown
 
@@ -69,12 +72,4 @@ kramdown:
     block:
       line_numbers: true
 
-# Adsense (change to "enabled" to activate, also your client id and ad slot. Create a new ad unit from your Adsense account to get the slot.)
-adsense: "disabled"
-#adsense-data-ad-client: "ca-pub-8093698544894146"
-#adsense-data-ad-slot: "1363087678"
-
-# Lazy Images ("enabled" or "disabled")
-lazyimages: "disabled"
-
-exclude: [changelog.md, LICENSE.txt, README.md, Gemfile, Gemfile.lock]
+exclude: [changelog.md, LICENSE.txt, README.md, Gemfile, Gemfile.lock, vendor]
