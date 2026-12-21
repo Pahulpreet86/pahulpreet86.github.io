@@ -1,11 +1,13 @@
 ---
 layout: post
 title:  "Name Entity Recognition (NER) - Methods and Pre-Trained Models Review"
-author: Pahul Preet Singh Kohli
+author: Pahulpreet Singh Kohli
 categories: [ NLTK, Stanford NER, spaCy, Flair, Deep Pavlov, Polyglot NER, NER, Named Entity Recognition, NLP, Natural Language Processing] 
 image: assets/images/ner-pretrained.jpeg
 description: "NER is extraction of named entities and their classification into predefined categories such as location, organization, name of a person, etc. The named entity is any real words object denoted with a proper name. This helps to recognize entities in the document, which are more informative and explains the context."
 comments: false
+redirect_from:
+  - /named-entity-recognition/
 ---
 
 

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Strategy Is Mostly Saying No"
-author: Pahul Preet Singh Kohli
+author: Pahulpreet Singh Kohli
 categories: [Strategy, Product Management, Semantic Layer]
 description: "Why the real cost of a good feature request is the definition it adds, worked through one request against a single test: does this add a meaning our system must keep consistent forever?"
 comments: false

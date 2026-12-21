@@ -3,6 +3,7 @@ layout: page
 title: About
 permalink: /about
 comments: false
+description: "Who Pahulpreet Singh Kohli is: a founding engineer with 8+ years building AI, data and cloud products, with research, education and contact details."
 ---
 
 I am a founding engineer. For the past eight years I have built AI, data and cloud products from the first customer conversation through to production, and stayed accountable for how they behave once real users depend on them.

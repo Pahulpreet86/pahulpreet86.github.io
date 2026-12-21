@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Agents Are a Retrieval Problem Wearing a Reasoning Costume"
-author: Pahul Preet Singh Kohli
+author: Pahulpreet Singh Kohli
 categories: [Engineering, LLM, RAG, AI Agents]
 description: "Most agent failures I have debugged were retrieval failures. Following one agent that answers one question from the wrong chunk shows how query expansion, Chain-of-Verification and a knowledge graph each change the outcome, and when they do not."
 comments: false

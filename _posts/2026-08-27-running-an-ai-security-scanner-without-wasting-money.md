@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Running an AI Security Scanner Without Wasting Money"
-author: Pahul Preet Singh Kohli
+author: Pahulpreet Singh Kohli
 categories: [Security, DevSecOps, AI Tooling, Codex]
 description: "Notes from a weekend with OpenAI's Codex Security CLI: how to scope a scan so it finds real, reachable vulnerabilities instead of burning your cost cap on node_modules."
 comments: false

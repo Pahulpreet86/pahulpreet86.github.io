@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "When Investors Ask an AI Instead of Google"
-author: Pahul Preet Singh Kohli
+author: Pahulpreet Singh Kohli
 categories: [Strategy, Asset Management, AI Search, GEO]
 description: "What happens to a fund page when an investor asks ChatGPT or Gemini to compare two funds instead of searching for them, and how asset managers can reorganise content so generative engines can read and cite it."
 comments: false

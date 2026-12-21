@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "“Low Stock” Is a Product Decision, Not a Model Metric"
-author: Pahul Preet Singh Kohli
+author: Pahulpreet Singh Kohli
 categories: [Product Management, ML Systems, UX, Decision Design]
 description: "One item's availability probability followed from model output to a badge and a Request button, and why the business metric moved at the badge rather than at the model."
 comments: false

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Seven Reports, One Bottleneck"
-author: Pahul Preet Singh Kohli
+author: Pahulpreet Singh Kohli
 categories: [Strategy, AI Adoption, Data Governance, Operating Model]
 description: "Seven AI reports this year agree the blocker is the operating model, not talent or models. Following one domain, vendor management, through the usual order and through SPAR to see why the sequence decides whether the agent reaches production."
 comments: false

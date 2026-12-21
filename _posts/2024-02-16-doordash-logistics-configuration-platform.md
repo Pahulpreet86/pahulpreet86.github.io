@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "When Configuration Outgrows Git"
-author: Pahul Preet Singh Kohli
+author: Pahulpreet Singh Kohli
 categories: [Platform Engineering, Architecture, Configuration, Case Study]
 description: "Notes on DoorDash's logistics configuration post: what a one-line change costs when the config is a megabyte JSON file in GitHub, and what changes when it becomes a versioned row in CockroachDB."
 comments: false

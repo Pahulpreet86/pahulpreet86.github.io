@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Turning Short Videos into Knowledge Cards"
-author: Pahul Preet Singh Kohli
+author: Pahulpreet Singh Kohli
 categories: [Knowledge Management, Whisper, Gemini, Go, Tooling]
 description: "A small Go service that takes a Reel or Short, transcribes it locally with whisper.cpp, and writes a structured knowledge card. One external call, everything else on your machine."
 comments: false

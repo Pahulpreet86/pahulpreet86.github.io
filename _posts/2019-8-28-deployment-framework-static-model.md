@@ -1,11 +1,13 @@
 ---
 layout: post
 title:  "Deployment Framework - Static Machine Learning Model"
-author: Pahul Preet Singh Kohli
+author: Pahulpreet Singh Kohli
 categories: [Machine Learning, Deployment, Data Science] 
 image: assets/images/static_model_framework.png
 description: "Static model is trained offline. That is, we train the model exactly once and then use that trained model for a while."
 comments: false
+redirect_from:
+  - /creating-python-virtual-environment/
 ---
 
 A static model is trained offline. We train it exactly once and then use that trained model for a while. Suppose we train one on a laptop to predict a delivery time from an order's features; the question is how it gets from the laptop to the server that answers requests.

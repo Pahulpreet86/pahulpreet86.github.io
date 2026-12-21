@@ -1,11 +1,15 @@
 ---
 layout: post
 title:  "Topic Modelling - Latent Dirichlet Allocation"
-author: Pahul Preet Singh Kohli
+author: Pahulpreet Singh Kohli
 categories: [ Topic Modeling, Latent Dirichlet Allocation, LDA, NLP, Natural Language Processing] 
 image: assets/images/topic-modelling.jpeg
 description: "Topic Modelling is used to extract topics from a collection of documents.The topics are fundamentally a cluster of similar words. This help in the understanding of hidden semantic structure between words of a large number of the extensive texts at an aggregate level."
 comments: false
+redirect_from:
+  - /nlp-basic-text-processing/
+  - /term-frequency-inverse-document-frequency/
+  - /text-analysis/
 ---
 
 Suppose we have a collection of documents and one of them reads "the bank raised interest rates". Topic modelling is used to extract topics from a collection like this. A topic is fundamentally a cluster of similar words, and finding these clusters helps us understand the hidden semantic structure between the words of a large number of extensive texts at an aggregate level.

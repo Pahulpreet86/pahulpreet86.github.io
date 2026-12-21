@@ -7,6 +7,9 @@
   <meta name="google-site-verification" content="emg4f3wUBxoDq7gNP2ZHpgm6J5EP3ijlNbZG3cmKcUw" />
 
   <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="author" content="{{ site.author.name }}">
+  <meta name="theme-color" content="#2f2f41">
 
   <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="16x16 32x32 48x48">
   <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/images/favicon-32.png' | relative_url }}">
@@ -20,6 +23,8 @@
   <link href="{{ '/assets/css/style.css' | relative_url }}" rel="stylesheet">
 
   {% seo title=false %}
+  {% feed_meta %}
+  {% include structured-data.html %}
 
   <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':

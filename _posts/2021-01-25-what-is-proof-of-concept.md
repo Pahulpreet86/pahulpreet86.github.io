@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "What is Proof of Concept (POC)?"
-author: Pahul Preet Singh Kohli
+author: Pahulpreet Singh Kohli
 categories: [Proof of Concept, Proof of Principle, POC, Product Management] 
 image: assets/images/poc.jpeg
 description: "Proof of Principle / Proof of Concept (POC) is an approach widely used in companies, before going forward with development, to determine feasibility of a concept for project or potential product."

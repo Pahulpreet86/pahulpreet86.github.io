@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Introduction to Graph Database"
-author: Pahul Preet Singh Kohli
+author: Pahulpreet Singh Kohli
 categories: [Graph Database, Data Management, Triple Stores, RDF, Resource Description Framework, Property Graph, Hypergraph] 
 image: assets/images/graphdatabase.jpeg
 description: "Graph Database are increasingly being adopted in various industries, such as healthcare, retail, financial services, given their ability to represent data from the real world and help to analyse various data relationships. Graph Database is a NoSQL database which uses nodes to store data entities, and edges to store relationships between the entities."

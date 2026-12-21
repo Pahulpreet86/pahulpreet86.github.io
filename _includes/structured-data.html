@@ -1,0 +1,99 @@
+{%- comment -%}
+Supplements jekyll-seo-tag's JSON-LD (BlogPosting / WebSite / Person) with
+breadcrumbs, article metadata that answer engines use (keywords, section,
+word count, reading time, speakable), a Blog listing on the home page and a
+ProfilePage on About.
+{%- endcomment -%}
+{%- assign site_url = site.url | append: site.baseurl -%}
+{%- assign page_url = page.url | absolute_url -%}
+{%- assign person_id = site_url | append: '/about#person' -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": {{ person_id | jsonify }},
+      "name": {{ site.author.name | jsonify }},
+      "url": {{ site_url | append: '/about' | jsonify }},
+      "image": {{ '/assets/images/og-default.png' | absolute_url | jsonify }},
+      "jobTitle": "Founding Engineer",
+      "description": "Founding engineer with 8+ years building AI, data and cloud products from concept to production.",
+      "knowsAbout": ["Enterprise architecture", "Data governance", "Semantic layers and ontologies", "LLM systems and AI agents", "Data engineering", "Cloud data platforms", "Product strategy"],
+      "alumniOf": [
+        {"@type": "CollegeOrUniversity", "name": "University of Hyderabad"},
+        {"@type": "CollegeOrUniversity", "name": "Bharati Vidyapeeth's College of Engineering"}
+      ],
+      "sameAs": {{ site.social.links | jsonify }}
+    }
+    {%- if page.url == '/' -%}
+    ,{
+      "@type": "Blog",
+      "@id": {{ site_url | append: '/#blog' | jsonify }},
+      "url": {{ site_url | append: '/' | jsonify }},
+      "name": {{ site.title | append: ' — Blog' | jsonify }},
+      "description": {{ site.tagline | jsonify }},
+      "inLanguage": "en",
+      "author": {"@id": {{ person_id | jsonify }}},
+      "blogPost": [
+        {%- for post in site.posts limit: 40 -%}
+        {
+          "@type": "BlogPosting",
+          "headline": {{ post.title | jsonify }},
+          "url": {{ post.url | absolute_url | jsonify }},
+          "datePublished": {{ post.date | date_to_xmlschema | jsonify }},
+          "description": {{ post.description | default: post.excerpt | strip_html | strip_newlines | truncate: 200 | jsonify }}
+        }{% unless forloop.last %},{% endunless %}
+        {%- endfor -%}
+      ]
+    }
+    {%- elsif page.url == '/about' -%}
+    ,{
+      "@type": "ProfilePage",
+      "@id": {{ page_url | append: '#profile' | jsonify }},
+      "url": {{ page_url | jsonify }},
+      "name": "About Pahulpreet Singh Kohli",
+      "mainEntity": {"@id": {{ person_id | jsonify }}},
+      "inLanguage": "en"
+    }
+    {%- elsif page.layout == 'post' -%}
+    {%- assign words = page.content | strip_html | number_of_words -%}
+    {%- assign minutes = words | divided_by: 200 | at_least: 1 -%}
+    ,{
+      "@type": "Article",
+      "@id": {{ page_url | append: '#article' | jsonify }},
+      "mainEntityOfPage": {{ page_url | jsonify }},
+      "headline": {{ page.title | jsonify }},
+      "description": {{ page.description | jsonify }},
+      "image": {{ page.image | absolute_url | jsonify }},
+      "author": {"@id": {{ person_id | jsonify }}},
+      "publisher": {"@id": {{ person_id | jsonify }}},
+      "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+      "dateModified": {{ page.last_modified_at | default: page.date | date_to_xmlschema | jsonify }},
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "articleSection": {{ page.categories | first | jsonify }},
+      "keywords": {{ page.categories | join: ', ' | jsonify }},
+      "wordCount": {{ words }},
+      "timeRequired": "PT{{ minutes }}M",
+      "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".post-title", ".content > p:first-of-type"]}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": {{ site_url | append: '/' | jsonify }}},
+        {"@type": "ListItem", "position": 2, "name": {{ page.title | jsonify }}, "item": {{ page_url | jsonify }}}
+      ]
+    }
+    {%- elsif page.title -%}
+    ,{
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": {{ site_url | append: '/' | jsonify }}},
+        {"@type": "ListItem", "position": 2, "name": {{ page.title | jsonify }}, "item": {{ page_url | jsonify }}}
+      ]
+    }
+    {%- endif %}
+  ]
+}
+</script>

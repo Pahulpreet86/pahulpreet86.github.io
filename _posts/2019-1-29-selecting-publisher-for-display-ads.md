@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Selecting Publisher for Display Ads"
-author: Pahul Preet Singh Kohli
+author: Pahulpreet Singh Kohli
 categories: [Digital Advertising, Digital Strategy, Display Ads, Digital Publishers, Branding] 
 image: assets/images/SelectingthePublisher.jpg
 description: "Finding the right publisher is crucial for the success of your marketing campaign. Site-direct buy from publishers provide advertisers an advantage over their competitor such as better ad quality, ad placements and help from publisher's team in achieving your campaign's goal."

@@ -1,0 +1,24 @@
+---
+layout: null
+permalink: /llms-full.txt
+sitemap: false
+---
+# {{ site.title }} — full text
+
+> {{ site.description }}
+
+Author: {{ site.author.name }} ({{ site.url }}/about). Each section below is one article: title, canonical URL, publication date, categories, then the full plain-text body.
+
+{% for post in site.posts %}
+---
+
+# {{ post.title }}
+
+URL: {{ post.url | absolute_url }}
+Published: {{ post.date | date: "%Y-%m-%d" }}
+Categories: {{ post.categories | join: ", " }}
+Summary: {{ post.description | strip_newlines }}
+
+{{ post.content | replace: '<figure', '<p' | replace: '</figure>', '</p>' | strip_html | replace: '&amp;', '&' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&quot;', '"' | replace: '&#39;', "'" | strip | normalize_whitespace | replace: '. ', '.
+' }}
+{% endfor %}

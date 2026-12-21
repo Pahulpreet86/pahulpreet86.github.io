@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "The Update-Heavy Workload Nobody Designs For"
-author: Pahul Preet Singh Kohli
+author: Pahulpreet Singh Kohli
 categories: [Engineering, Data Engineering, Architecture, Lakehouse]
 description: "90% of Notion's writes are updates, and their warehouse was built for the other 10%. Following one edited row through an insert-optimised warehouse and a CDC-to-Hudi path shows why the insert-to-update ratio should pick the engine."
 comments: false

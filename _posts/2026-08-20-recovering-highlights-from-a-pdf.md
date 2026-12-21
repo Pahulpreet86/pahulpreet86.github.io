@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Recovering Highlights from a PDF"
-author: Pahul Preet Singh Kohli
+author: Pahulpreet Singh Kohli
 categories: [PDF, Knowledge Management, Claude, Python, Tooling]
 description: "A PDF stores where you highlighted, not what. Recovering the text means mapping annotation coordinates back onto the page's text layer, and that turns out to be a weekend's work."
 comments: false

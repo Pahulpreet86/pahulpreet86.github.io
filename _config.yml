@@ -1,10 +1,26 @@
 # Site
-name: "Pahul Preet Singh Kohli"
-title: "Pahul Preet Singh Kohli"
+name: "Pahulpreet Singh Kohli"
+title: "Pahulpreet Singh Kohli"
 description: "Pahulpreet Singh Kohli — founding engineer building AI, data and cloud products. Essays on enterprise architecture, data platforms, LLM systems and the trade-offs behind production systems."
-logo: 'assets/images/logo.png'
-favicon: 'assets/images/favicon-32.png'
+url: "https://pahulpreet86.github.io"
 baseurl: ''
+lang: en
+timezone: Asia/Kolkata
+logo: 'assets/images/apple-touch-icon.png'
+favicon: 'assets/images/favicon-32.png'
+tagline: "Essays on applied AI, data platforms and enterprise architecture"
+
+# jekyll-seo-tag inputs (Person / sameAs / og defaults)
+author:
+  name: Pahulpreet Singh Kohli
+  url: https://pahulpreet86.github.io/about
+  linkedin: pahul-preet-singh-kohli
+  github: pahulpreet86
+social:
+  name: Pahulpreet Singh Kohli
+  links:
+    - https://www.linkedin.com/in/pahul-preet-singh-kohli/
+    - https://github.com/pahulpreet86
 google_analytics: 'UA-133325355-1'
 include: ["_pages"]
 permalink: :title/
@@ -27,6 +43,16 @@ collections:
 defaults:
   - scope:
       path: ""
+    values:
+      image: /assets/images/og-default.png
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+      author: Pahulpreet Singh Kohli
+  - scope:
+      path: ""
       type: "book_notes"
     values:
       layout: "note"
@@ -35,6 +61,15 @@ defaults:
       type: "paper_notes"
     values:
       layout: "note"
+  # keep binary assets out of the sitemap
+  - scope:
+      path: "assets"
+    values:
+      sitemap: false
+  - scope:
+      path: "research"
+    values:
+      sitemap: false
 
 # Home page hero (edit freely)
 hero:
@@ -47,9 +82,9 @@ hero:
 
 # Authors
 authors:
-  Pahul Preet Singh Kohli:
-    name: Pahul Preet Singh Kohli
-    display_name: Pahul Preet Singh Kohli
+  Pahulpreet Singh Kohli:
+    name: Pahulpreet Singh Kohli
+    display_name: Pahulpreet Singh Kohli
     email: pahulpreet86@gmail.com
     linkedin: https://www.linkedin.com/in/pahul-preet-singh-kohli/
     description: "Founding Engineer — building AI, data and cloud products from concept to production"
@@ -61,7 +96,12 @@ plugins:
   - jekyll-sitemap
   - jekyll-feed
   - jekyll-seo-tag
+  - jekyll-redirect-from
   - jekyll-archives
+
+feed:
+  posts_limit: 40
+  excerpt_only: false
 
 # Archives
 jekyll-archives:
@@ -81,4 +121,4 @@ kramdown:
     block:
       line_numbers: true
 
-exclude: [.env, changelog.md, LICENSE.txt, README.md, Gemfile, Gemfile.lock, vendor]
+exclude: [.env, changelog.md, LICENSE.txt, README.md, Gemfile, Gemfile.lock, vendor, _archive, docker-compose.yml, site]

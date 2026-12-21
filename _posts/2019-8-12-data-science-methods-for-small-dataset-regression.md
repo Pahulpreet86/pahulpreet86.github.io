@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Data Science Methods for Small Dataset (Regression)"
-author: Pahul Preet Singh Kohli
+author: Pahulpreet Singh Kohli
 categories: [Machine Learning, Regression, Small Dataset, Problems & Solutions, Data Science] 
 image: assets/images/small-dataset.jpeg
 description: "Small data sets are trickier to handle, require a different set of algorithms and a different set of skills."

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Context Layer, Semantic Layer, Ontology: Three Words, Three Problems"
-author: Pahul Preet Singh Kohli
+author: Pahulpreet Singh Kohli
 categories: [Engineering, Semantic Layer, Ontology, AI Agents]
 description: "Semantic layer, ontology and context layer get used interchangeably. Following one agent task, pausing a shipment for the customer who called, shows that each prevents a different failure and why the order you build them in matters."
 comments: false

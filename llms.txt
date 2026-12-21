@@ -1,0 +1,35 @@
+---
+layout: null
+permalink: /llms.txt
+sitemap: false
+---
+# {{ site.title }}
+
+> {{ site.description }}
+
+Personal site and blog of {{ site.author.name }}, a founding engineer who builds AI, data and cloud products. The essays below follow one concrete example through a mechanism and end on a decision the reader can make. Each is a self-contained article; full text of every article is available at {{ site.url }}/llms-full.txt.
+
+Author: {{ site.author.name }} — {{ site.url }}/about
+LinkedIn: https://www.linkedin.com/in/pahul-preet-singh-kohli/
+GitHub: https://github.com/pahulpreet86
+
+## Core thesis
+
+- [The Modular Enterprise Shift]({{ site.url }}/the-modular-enterprise-shift/): From monolithic SaaS to an enterprise-owned, AI-ready architecture. Introduces the SPAR framework (Semantic, Policy, Access, Readiness) for opening one business domain at a time to SaaS tools and AI agents while the enterprise keeps its data, definitions and workflow state.
+- PDF version: {{ site.url }}/research/modular-enterprise-shift/modular-enterprise-shift.pdf
+
+## Strategy
+{% for post in site.posts %}{% if post.categories contains 'Strategy' or post.categories contains 'Enterprise Architecture' and post.categories contains 'AI' %}- [{{ post.title }}]({{ post.url | absolute_url }}): {{ post.description | strip_newlines }}
+{% endif %}{% endfor %}
+## Product
+{% for post in site.posts %}{% if post.categories contains 'Product Management' %}- [{{ post.title }}]({{ post.url | absolute_url }}): {{ post.description | strip_newlines }}
+{% endif %}{% endfor %}
+## Engineering and case studies
+{% for post in site.posts %}{% unless post.categories contains 'Strategy' or post.categories contains 'Product Management' or post.url == '/the-modular-enterprise-shift/' %}- [{{ post.title }}]({{ post.url | absolute_url }}): {{ post.description | strip_newlines }}
+{% endunless %}{% endfor %}
+## Other pages
+
+- [About]({{ site.url }}/about): background, roles, research and education.
+- [Papershelf]({{ site.url }}/papershelf): papers read, with notes.
+- [Bookshelf]({{ site.url }}/bookshelf): books read, with notes.
+- [RSS feed]({{ site.url }}/feed.xml)

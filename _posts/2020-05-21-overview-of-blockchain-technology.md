@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Overview of Blockchain Technology"
-author: Pahul Preet Singh Kohli
+author: Pahulpreet Singh Kohli
 categories: [Blockchain, Smart Contract] 
 image: assets/images/blockchain.jpeg
 description: "The blockchain is an ordered data structure, which stores the blocks of transactions in back-linked list form.The blocks in the blockchain are linked back to their parent or previous block. Therefore, blockchain can be imagined as a vertical stack with the first block at the bottom and its child blocks forming layered structure one on top of the other with the youngest child at the top.The height of the stack will refer to the size of the blockchain."
