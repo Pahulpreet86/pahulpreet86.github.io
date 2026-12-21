@@ -8,51 +8,30 @@ description: "Finding the right publisher is crucial for the success of your mar
 comments: false
 ---
 
-Finding the right publisher is crucial for the success of your marketing campaign. Site-direct buy from publishers provide advertisers an advantage over their competitor such as better ad quality, ad placements and help from publisher's team in achieving your campaign's goal.
+Suppose you are planning a display campaign for a product and want to buy the ad space site-direct, from the publisher itself. Finding the right publisher is crucial to the campaign, because a site-direct buy is what gives you an advantage over competitors: better ad quality, better ad placements, and help from the publisher's team in achieving your campaign's goal. The question is how to tell a good publisher from a poor one before you commit. Advertisers look at three groups of metrics.
 
-The advertisers look for the following metrics for direct media buys from publishers:                  
-**Qualitative Metrics:**                       
+## Who reads the site?
 
-**1. Strong Brand Recognition**: of the publisher in the market help in drawing relevant traffic to your product ads.
+The qualitative metrics come first. A publisher with strong brand recognition in the market draws relevant traffic to your product ads, since people already go there. Next is contextual targeting: whether the content on the publisher's website relates to your product ad. A user who came for the content is likely to view a related ad as well and is therefore more likely to click, so the match improves conversion rate. Then compare audience demographics, the age, gender and location of the publisher's audience, with the target audience for your product ads. You want the two to overlap.
 
-**2. Contextual Targeting**: that is the content on the publisher's website is in relation to your product ad. This help to improve conversion rate as the user interested in content will view your product ad as well and is, therefore, more likely to click.
+## How does the site behave?
 
-**3. Audience Demographics**: includes age, gender, and location of the audience. The audience demographics of the publisher should overlap with the target audience for your product ads.               
+Now the quantitative metrics. Traffic distribution tells you how visitors arrive at the publisher's website through different channels. Organic visitors come through search engine results, without an ad. Social visitors come through social networking sites such as Instagram, Facebook, LinkedIn, Twitter or Pinterest. Referral visitors come through other sites. While screening publishers, look for the one with higher organic and referral traffic, because that is what makes for better campaign performance.
 
-**Quantitative Metrics:**                       
+Average page views per visit is the average number of pages a visitor opens on the website. A high figure indicates easy navigation and an optimised UI/UX design, so visitors keep moving through the site. Average user session duration is the average length of a user session in a particular time period. A long session implies the content is engaging enough to grab the user's attention.
 
+Engagement rate measures how much users interact with the publisher's website, and it is defined from the bounce rate:
 
+Engagement Rate (percentage) = 100 - Bounce Rate (percentage)
 
-**1. Traffic Distribution**: is the distribution of the visitors through different channels to  the publisher's website:
- 
+A publisher with a high engagement rate offers a more likely conversion for your product ad.
 
- - **Organic**: are those visitors that come through the search engine   
-   results (without ad).            
- - **Social**: are those visitors that come      through social
-   networking site such as Instagram, Facebook, LinkedIn,    Twitter or
-   Pinterest.  
- - **Referral**: are those visitors that come through other sites.
+## Can the site carry your ad?
 
- 
-While screening publishers for the marketing campaign, the advertiser look for the publisher with a higher organic and referral traffic for better market campaign performance.
+Finally, the ad metrics: the ad type and the dimensions of the ad space available on the publisher's website. For the campaign to be effective, check that the website supports different ad formats, text, image and responsive, and that it allows easy updating of ads.
 
-**2. Average page views per visit**: is the average number of pageview per visitor to the website. A high number of average page view per visit indicate easy navigation and an optimized UI/UX design of the website.
+Score each candidate on all three groups before you buy. A publisher whose audience matches yours but whose site cannot run your ad format, or cannot update it once live, will not deliver the campaign however good the match looks.
 
-**3. Average User Session Duration**: is the average length of a user session in a particular time period. A high session duration of publisher's website implies that the content is engaging enough to grab users attention. 
-       
-**4. Engagement Rate**: measure the interaction of the users with the publisher's website. It is defined as:            
-     Engagement Rate (percentage) =100 - Bounce Rate (percentage)               
-A high engagement rate of publisher's website offers more likely conversion for your product ad.
-
-**Ad Metrics:**                 
-Ad Metrics defines the ad type and dimensions of the ad space available on the publisher's website for advertisement. For effectiveness of the marketing campaign, the advertiser should check that the publisher's website supports:
-	
-
- - **Different Ad format**: Text, Image, Responsive 
-    
- - **Easy updation of Ads**
-
-                        
 ### References
 1. <a href="https://blog.adbeat.com/how-to-choose-publishers-advertising-campaigns/">https://blog.adbeat.com/how-to-choose-publishers-advertising-campaigns/</a>
 2. <a href="https://blog.parse.ly/post/5580/metrics-actually-matter-publishers/">https://blog.parse.ly/post/5580/metrics-actually-matter-publishers/</a>

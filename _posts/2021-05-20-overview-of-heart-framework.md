@@ -10,130 +10,53 @@ comments: false
 
 
 
-The **HEART Framework** is designed by Google to focus on a few primary user metrics and then quantify those metrics to evaluate them critically.
-
+The **HEART Framework** was designed by Google to focus on a few primary user metrics and then quantify those metrics so they can be evaluated critically.
 
 **Need for the Framework**
--   Evaluation of customer engagement on a wide scale becomes a non-rival challenge as more products and services are deployed on the web.
--   User-centered metrics for web applications are necessary to track the progress and direct the product decisions.
+
+As more products and services are deployed on the web, evaluating customer engagement on a wide scale becomes a non-trivial challenge. User-centered metrics for web applications are necessary to track progress and direct product decisions.
+
+To make each letter concrete, suppose a notes app ships a feature that lets a user share a note with a colleague. We measure that one feature.
 
 ## HEART Framework
 
 **H - Happiness**
-    
 
--   Describes metrics attitudinal in nature.
-    
--   Relate to subjective aspect of user experience such as
-    
-	-   User Satisfaction
-	    
-	-   Visual Appeal
-	    
-	-   Likelihood to Recommend
-	    
-	-   Perceived Ease of Use
-    
+Happiness metrics are attitudinal in nature. They relate to the subjective aspects of the user experience: user satisfaction, visual appeal, likelihood to recommend, and perceived ease of use. For sharing, we ask users who shared a note how satisfied they were.
+
 **E - Engagement**
-    
 
--   Describes the level of Engagement with the product / feature.
-    
--   Metrics refers to
-	    
-
-	-   Frequency
-	    
-	-   Intensity
-	    
-	-   Depth of Interaction (over period of time)
-	    
-
--   Generally reported as an average, ratios or percentages.
-    
+Engagement describes the level of engagement with the product or feature. Its metrics refer to frequency, intensity and depth of interaction over a period of time, generally reported as averages, ratios or percentages. For sharing: the average number of notes shared per user per week.
 
 **A - Adoption**
-    
 
--   Describe the use of product / feature by the new user during a period of time.
-    
--   Definition of use can change based on the nature of the goals, such as
-    
-	
-	-   Visiting the feature page
-	    
-	-   Completion of a specific task
-    
+Adoption describes use of the product or feature by new users during a period of time. The definition of use changes with the goal: visiting the feature page, or completing a specific task. We have to decide whether opening the share dialog counts, or only a completed share.
+
 **R - Retention**
-    
 
--   Describe the use of product / feature by the users of a given period still present in some later period.
-    
--   Can be measured over different periods of time such as
-    
-	
-	-   Week to Week
-	    
-	-   Monthly
-	    
-	-   90 Day Period
+Retention describes the users of a given period who are still present in some later period, measured week to week, monthly, or over a 90 day period. Of the users who shared in week one, how many share again in week two?
 
 **T - Task Success**
 
-    
-
--   Describe traditional metrics of user experience such as efficiency, effectiveness, and error rate.
-    
--   If an optimal path exists for a particular task, it is possible to measure how closely users follow it.
-    
+Task Success describes the traditional metrics of user experience: efficiency, effectiveness and error rate. If an optimal path exists for a task, we can measure how closely users follow it. Sharing has one: open the note, tap share, pick a recipient, confirm. We count how many users take exactly that route.
 
 ## Goals - Signals - Metrics Process
 
-**Goals**
-    
+HEART gives us the categories. Goals - Signals - Metrics turns a category into a number on a dashboard.
 
--   Articulating the goals of the product / feature.
-    
--   Every user centered metric is attached to the goal and can be used to track the progress for the same.
-    
--   This step includes:
-    
-	
-	-   Identify goals of product / feature.
-	    
-	-   Identify what users need to accomplish.
-	    
-	-   What redesign is trying to achieve.
-	    
-	-   Use of HEART Framework for articulation.
-    
+**Goals**
+
+We articulate the goals of the product or feature. Every user-centered metric is attached to a goal and tracks progress towards it. This step includes identifying the goals of the product or feature, identifying what users need to accomplish, stating what the redesign is trying to achieve, and using the HEART Framework for articulation. For our feature, users need to get a note to a colleague without leaving the app: an Engagement goal and a Task Success goal.
 
 **Signals**
-    
 
--   Identifying signals that indicate the success of the goals.
-    
--   Translate the success / failure of goals in terms of user behaviour or attitude, and identify:
-    
-	
-	-   Attitudinal / Behaviour signals.
-	    
-	-   Signals that are sensitive and specific to the goals.
-    
+We identify signals that indicate success of those goals: translate success or failure into user behaviour or attitude, and pick attitudinal or behavioural signals that are sensitive and specific to the goals. A completed share is a behavioural signal; a satisfaction rating after sharing is attitudinal. Total app opens is not specific enough.
 
 **Metrics**
-    
 
--   Building specific metrics to track on the dashboard.
-    
--   Translate signals into metrics for tracking over time, and ensuring:
-	    
+We build specific metrics to track on the dashboard by translating the signals into metrics tracked over time. We make sure the metrics are stable over time, using averages, ratios and percentages; accurate, based on application or web logs; and extended beyond the standard set so we can compare the product with competitors or with our other products. Our completed-share signal becomes the percentage of active users who complete at least one share per week, read from the logs.
 
-	-   Use of stable metrics over time such as averages, ratios, and percentages
-	    
-	-   Accuracy of metrics based on application / web logs.
-	    
-	-   Additional metrics than the standard set for allowing products comparison with others such as competitors or within products.
+To check whether a metric earns its place, change the feature and watch it: if the share flow loses a step and the Task Success metric does not move, the metric is not measuring the goal.
 
 ### Reference
 -   [Measuring the User Experience on a Large Scale: User-Centered Metrics for Web Applications - Google Research Publications](https://research.google/pubs/pub36299/)

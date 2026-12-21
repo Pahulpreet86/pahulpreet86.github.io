@@ -9,14 +9,13 @@ comments: false
 ---
 
 
-
 ### **Name Entity Recognition**
-NER is extraction of named entities and their classification into predefined categories such as location, organization, name of a person, etc. The named entity is any real words object denoted with a proper name. This helps to recognize entities in the document, which are more informative and explains the context.
+NER is the extraction of named entities and their classification into predefined categories such as location, organization, name of a person, etc. A named entity is any real-world object denoted with a proper name. These are the parts of a document that carry the most information and explain its context.
 
-Following are the pre-trained models used for NER:
+Suppose we hand each pre-trained model the same sentence: "Apple opened a store in London in 2019." Every model below will try to tag Apple and London, but whether "2019" gets a label at all depends on the tag set the model was trained on, so for each one we look at the training data, the algorithm, and the entities it knows about.
 
 - **NLTK**
-    - **Algorithm**: The text is tokenized > the tokens are passed through a Part Of Speech (POS) tagger > a parser chunks the tokens based on their POS tags to find named entities.
+    - **Algorithm**: The text is tokenized > the tokens are passed through a Part Of Speech (POS) tagger > a parser chunks the tokens based on their POS tags to find named entities. So for our sentence, Apple and London are first tagged as proper nouns, and the chunker then decides which proper-noun chunks are entities and of which type. The tag set includes Date, so 2019 can be labelled.
 
 <style type="text/css">
 .tg  {border-collapse:collapse;border-spacing:0;}
@@ -46,8 +45,9 @@ Following are the pre-trained models used for NER:
 
 - **Stanford NER**
     - Stanford NER is also known as CRFClassifier.
-	- **Algorithm**: A CRF is a conditional sequence model which represents the probability of a hidden state sequence given some observations.
+	- **Algorithm**: A CRF is a conditional sequence model which represents the probability of a hidden state sequence given some observations. For our sentence the observations are the tokens and the hidden states are the entity tags, so the label for "London" depends on the labels chosen for the words around it, not just on the word itself.
 	- This is especially useful in modeling time-series data where the temporal dependency can manifest itself in various different forms.
+	- Three models ship with different tag sets. With the 3-class model, 2019 gets no label because there is no Date class; the 7-class model adds Date, Time, Money and Percent.
 
 <style type="text/css">
 .tg  {border-collapse:collapse;border-spacing:0;}
@@ -89,7 +89,8 @@ Following are the pre-trained models used for NER:
 <br />
 - **spaCy**
     - spaCy is an open-source software library for advanced Natural Language Processing, written in the programming languages Python and Cython.
-	- **Algorithm**: Convolutional layers with residual connections, layer normalization and maxout non-linearity. And a novel bloom embedding strategy with subword features is used to support huge vocabularies in tiny tables.
+	- **Algorithm**: Convolutional layers with residual connections, layer normalization and maxout non-linearity. A novel bloom embedding strategy with subword features is used to support huge vocabularies in tiny tables.
+	- All three English models are trained on OntoNotes and share the same 18 entity types, so 2019 gets a Date label from any of them. They differ in the word vectors they carry: the table lists none for `sm`, 20k unique vectors for `md` and 685k for `lg`.
 
 <style type="text/css">
 .tg  {border-collapse:collapse;border-spacing:0;}
@@ -130,9 +131,9 @@ Following are the pre-trained models used for NER:
 </table>
  <br />
 - **GATE (General Architecture for Text Engineering)**
-	- ANNIE (A Nearly-New Information Extraction System) is **rules-based system** that work on different layers of abstraction along the NLP pipeline
-	- **Algorithm**: ANNIE comprise of a set of modules comprising a tokenizer, a gazetteer, a sentence splitter, a part of speech tagger, a named entities transducer and a coreference tagger.
-	- ANNIE can be used as-is to provide basic information extraction functionality, or provide a starting point for more specific tasks.
+	- ANNIE (A Nearly-New Information Extraction System) is a **rules-based system** that works on different layers of abstraction along the NLP pipeline. Nothing here is learned from a labelled corpus, which is why the Data columns below are empty.
+	- **Algorithm**: ANNIE comprises a set of modules: a tokenizer, a gazetteer, a sentence splitter, a part of speech tagger, a named entities transducer and a coreference tagger. A gazetteer is a lookup list of known names, so in our sentence "London" can be matched directly; the transducer then applies rules over the tagged tokens.
+	- ANNIE can be used as-is to provide basic information extraction functionality, or as a starting point for more specific tasks. Its tag set stops at People, Location and Organization, so 2019 is not an entity for ANNIE.
 
 <style type="text/css">
 .tg  {border-collapse:collapse;border-spacing:0;}
@@ -160,8 +161,9 @@ Following are the pre-trained models used for NER:
 <br />
 - **Flair**
     - Flair is an openly available framework for a range of NLP tasks across different languages.
-	- **Algorithm**: A sentence is input as a character sequence into a pre-trained bidirectional character language model. From this LM, we retrieve for each word a contextual embedding by extracting the first and last character cell states.
+	- **Algorithm**: A sentence is input as a character sequence into a pre-trained bidirectional character language model. From this LM, we retrieve for each word a contextual embedding by extracting the first and last character cell states. So the embedding for "Apple" in our sentence is computed from the characters around it, and would differ in a sentence about fruit.
 	- This word embedding is then passed into a vanilla BiLSTM-CRF sequence labeler.
+	- Two models, two tag sets: `ner` uses the CoNLL 2003 four classes (no Date), `ner-ontonotes` uses the OntoNotes eighteen.
 
 <style type="text/css">
 .tg  {border-collapse:collapse;border-spacing:0;}
@@ -195,7 +197,7 @@ Following are the pre-trained models used for NER:
 </table>
 <br />
 - **Deep Pavlov**
-    - There are two main types of models available: standard RNN based and BERT based.
+    - There are two main types of models available: standard RNN based and BERT based. Each is offered on both CoNLL 2003 and OntoNotes, so you choose the tag set first and then whether to use the BERT variant.
 
 <style type="text/css">
 .tg  {border-collapse:collapse;border-spacing:0;}
@@ -243,7 +245,7 @@ Following are the pre-trained models used for NER:
 </table>
 <br />
 - **AllenNLP**
-    - fine grained ner: BiLSTM-CRF+ELMo
+    - fine grained ner: BiLSTM-CRF+ELMo, trained on OntoNotes, so it uses the same eighteen-type tag set as spaCy.
 
 <style type="text/css">
 .tg  {border-collapse:collapse;border-spacing:0;}
@@ -270,8 +272,9 @@ Following are the pre-trained models used for NER:
 </table>
 <br />
 - **Polyglot NER**
-	- It uses huge unlabelled datasets (like Wikipedia) with automatically inferred entity labels (via features such as hyperlinks).
-	- The internal links embedded in Wikipedia articles are used to detect named entity mentions. When a link points to an article identified by Freebase as an entity article,the anchor text is taken as a positive training example.
+	- It uses huge unlabelled datasets (like Wikipedia) with automatically inferred entity labels (via features such as hyperlinks), rather than a hand-annotated corpus.
+	- The internal links embedded in Wikipedia articles are used to detect named entity mentions. When a link points to an article identified by Freebase as an entity article, the anchor text is taken as a positive training example. In our sentence, a Wikipedia editor linking "London" to the London article has, in effect, annotated it for free.
+	- The tag set is Person, Locations and Organizations only.
 
 <style type="text/css">
 .tg  {border-collapse:collapse;border-spacing:0;}
@@ -298,6 +301,8 @@ Following are the pre-trained models used for NER:
 </table>
 <br />
 ### **Overview: NER Model Performance**
+
+The scores below are reported on two different test sets, CoNLL-2003 and OntoNotes 5, so compare a model only with others evaluated on the same dataset. A model scored on OntoNotes is being asked to get eighteen types right, including Date for our "2019"; a model scored on CoNLL-2003 is asked about four.
 
 <style type="text/css">
 .tg  {border-collapse:collapse;border-spacing:0;}
@@ -405,6 +410,8 @@ Following are the pre-trained models used for NER:
   </tr>
 </table>
 <br />
+So before you pick a model, decide whether you need 2019 (and Money, Percent, Product and the rest) labelled at all. If you do, the OntoNotes-trained models from spaCy, Flair, Deep Pavlov and AllenNLP, or NLTK and Stanford's 7-class model, are the candidates. If Person, Location and Organization are enough, the CoNLL-trained models, the rules-based ANNIE and Polyglot are all in play, and the last two were built without a hand-annotated corpus. Then run your own sentences through the shortlist and check the tags by hand.
+
 ### References
 
 - **NLTK**

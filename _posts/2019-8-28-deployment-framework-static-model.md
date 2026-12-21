@@ -8,69 +8,37 @@ description: "Static model is trained offline. That is, we train the model exact
 comments: false
 ---
 
+A static model is trained offline. We train it exactly once and then use that trained model for a while. Suppose we train one on a laptop to predict a delivery time from an order's features; the question is how it gets from the laptop to the server that answers requests.
 
-**-   Separate Training from the Server:**
--   Static model is trained offline. That is, we train the model exactly once and then use that trained model for a while.
-    
+**Separate Training from the Server:**
 
-  
+-   Training happens on the local machine. Once the model is complete, we save it and transfer it to the server, which uses it to make live predictions.
 
--   The model training is done on the local machine and once the model is complete, it is saved and transferred to server to make live predictions.
-    
+-   Packaging the ML model: to move it, the trained model is written out as a file. In Python the formats are:
 
-  
+	-   Pickle file: converts the Python object to a byte stream.
 
--   Packaging ML Model: the machine learning model is packaged as file in the following format (python):
-    
+	-   Predictive Model Markup Language (PMML): an XML-based file format for saving a prediction model.
 
-	-   Pickle file: converts python object to byte stream.
-	    
-	-   Predictive model markup language: xml based file format for saving prediction model.
-	    
-	-   Joblib File: A faster method for saving the model trained on a large dataset.
-	    
-	-   Gzip File: compress model to save storage space
-	    
+	-   Joblib file: a faster method for saving a model trained on a large dataset.
 
-  
+	-   Gzip file: compresses the model to save storage space.
 
--   The packaged ML model can be easily loaded by the server.
-    
+-   Whichever format we choose, the server loads the packaged model easily from the file.
 
-**-   ML Model as Standalone Model:**
-    
+**ML Model as Standalone Model:**
 
--   Every pre-processing step and feature engineering is replicated on the server-side for transforming raw input.
-    
+-   The server loads the ML model only. Every pre-processing and feature-engineering step is replicated on the server side, so a raw incoming order is transformed into the same features the model saw during training.
 
-  
+-   The transformed input goes into the model, and the model outputs its prediction in the required format.
 
--   The server loads the ML model only.
-    
+**Advantage of static model:**
 
-  
+-   A static model is cheaper to create and maintain than a dynamic model, which uses an online training methodology and retrains as new data arrives.
 
--   The transformed input is put in the model and the model outputs prediction in the required format.
-    
+**Drawback of static model:**
 
-  
-  
-
-**-   Advantage of static model:**
-    
-
--   Static Model is cheaper to create and maintain than Dynamic Model which uses online training methodology.
-    
-
-  
-
-**-   Drawback of static model:**
-    
-
--   Many information sources through which data is extracted and trained on, change over time, therefore, the input data must be monitored.
-    
-
-  
+-   Many of the information sources the training data was extracted from change over time, while the model stays fixed. So the input data reaching the server must be monitored; when it no longer looks like the training data, that is the signal to train again.
 
 ### References
 

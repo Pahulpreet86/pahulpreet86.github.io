@@ -10,26 +10,25 @@ comments: false
 
 
 
-**TF-IDF** : is an information retrieval technique that weighs a term’s frequency (TF) and its inverse document frequency (IDF). Each word or term has its respective TF and IDF score. The product of the TF and IDF scores of a term is called the TF*IDF weight of that term.
 
-**Term Frequency (TF)** : is the ratio of the number of times a word appear in the document to the total number of words in the documents.          
+Suppose we have two documents, s1 = "The cat sat on my face" and s2 = "The dog sat on my bed". TF-IDF is an information retrieval technique that weighs a term's frequency (TF) and its inverse document frequency (IDF); their product is the term's TF*IDF weight.
 
+Term frequency (TF) is the number of times a word appears in a document divided by the total words in it. cat and the each appear once in s1, so TF alone cannot separate them.
 
-**Inverse Data Frequency (IDF)** : assigns higher weightage to the rare words in the text corpus.        
-It is defined as the log of the ratio of number of documents to number of documents in which a particular words.          
+But the appears in both documents and cat in one. Inverse document frequency (IDF) gives rare words higher weight: the log of the number of documents over the number containing the word.
 
 ![image]({{ site.baseurl }}/assets/images/idf.png)
 
-
-**IDF Smoothing** :  is done to makes sure the terms with zero IDF don't get suppressed entirely.      
+Here the gets an IDF of zero. IDF smoothing stops such terms being suppressed entirely:
 
 ![image]({{ site.baseurl }}/assets/images/idf_smooth.png)
 
-**TF-IDF score** : is the product of the Term Frequency and  Inverse Data Frequency.           
+The TF-IDF score is the product of the two:
 
 ![image]({{ site.baseurl }}/assets/images/tfidf.png)
 
-***TF-IDF Implementation Code***:
+`TfidfVectorizer` below runs on s1 and s2 twice; only `smooth_idf` changes.
+
 ```python
 import pandas as pd
 from sklearn.feature_extraction.text import CountVectorizer, TfidfVectorizer
@@ -91,3 +90,5 @@ With Smoothing:
  0  0        1.40547  0        1.40547     1     1      1      1
  1  1.40547  0        1.40547  0           1     1      1      1
 ```
+
+In the output, the, sat, on and my appear in both sentences and score 1 in both runs. cat, face, dog and bed appear in one each and score 1.69315 without smoothing, 1.40547 with it. Smoothing narrows that gap without reordering, so turn it on when you want it tempered.

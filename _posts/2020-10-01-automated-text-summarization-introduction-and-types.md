@@ -9,92 +9,58 @@ comments: false
 ---
 
 
+**Automated text summarization** is the automated process of reducing the size of the original text while retaining its key information elements and context.
 
+Suppose we hand a summarizer a five-paragraph article about a new rail line and ask for two sentences back. Two challenges show up at once. Without a reasonable amount of background knowledge, the summarizer cannot achieve a high reduction rate. And once the two sentences come back, we cannot be sure it has not missed important information from the source.
 
-Automated Text Summarization is the automated process of reducing the original text 's size while retaining key information elements and the context.
+Approaches to the problem fall into two broad groups.
 
-  
+1. **Knowledge-poor** approaches depend on solutions that are independent of language and domain.
 
-The main challenge in automated text summarization is that without a reasonable amount of background knowledge a high reduction rate can not be achieved. 
+2. **Knowledge-rich** approaches rely significantly on a knowledge base, rules and laws that must be obtained and preserved, and that are specific to a particular language and domain.
 
-Anotherchallenge, is we can not be sure that the automated summarizer has not missed any important information from the source.
+To evaluate a summarizer, we calculate a set of metrics called **ROUGE**.
 
-  
+**ROUGE (Recall Oriented Understudy of Gisting Evaluation)** is a score based on the similarity in the sequences of words between a human-written summary and the machine-generated summary. For our article, a person writes two sentences and we compare word sequences with the machine's two.
 
-The automated text summarization approaches are categorized in two broad groups:
+## Types of Automated Text Summarization
 
-  
+### Extractive Summarization (Knowledge-poor)
 
-1.  **Knowledge-poor**: depends on solutions which are independent of language and domain.
-    
+An extractive summarizer draws sentences directly from the text based on a scoring feature. For our article it scores every sentence and returns the top two, word for word.
 
-  
+Advantages:
 
-2.  **Knowledge-rich**: rely significantly on knowledge base, rules, laws which must be obtained, preserved and are specific for particular language and domain.
-    
+- Independent of language and domain.
+- Easier to implement.
+- The most important information is usually included in the summary.
+- Because the sentences are the same as the source, you can easily backtrack each one to the article and understand its meaning in depth using the source itself.
 
-  
+Disadvantage:
 
-For evaluation of text summarization, a set of metrics called **ROUGE** is calculated.
+- The summary is synthetic and incoherent. Two sentences from different paragraphs do not have to connect.
 
-**ROUGE (Recall Oriented Understudy of Gisting Evaluation)**: is a score based on the similarity in the sequences of words between a human-written text summary and the machine generated summary.
+### Abstractive Summarization (Knowledge-rich)
 
-## Types of Auttomated Text Summarization
+An abstractive summarizer generates the summary by interpreting the text with advanced NLU (Natural Language Understanding) techniques. It rephrases sentences and incorporates information from the full text to create a summary that resembles a human-written abstract. For our article it might fold the opening date and the route into one new sentence.
 
-1.   ### Extractive Summarization (Knowledge-poor)
-		-   Extractive summary method draws sentences directly from the text based on a scoring feature.
-		    
-	
-		-   #### Advantages
-		    
-	
-			-   Independent of language and domain.
-			    
-			-   Easier implementation.
-			    
-			-   Most important information usually included in extractive summary.
-			    
-			-   Since the sentences are the same as the source, they can be easily backtracked to understand in depth meaning using the source itself.
-			    
+Advantage:
 
-		-   #### Disadvantages
-		    
+- The summary is closer to a human-created one.
 
-			-   Summary generated are synthetic and incoherent.
-			    
-  
+Disadvantages:
 
-2.   ### Abstractive Summarization (Knowledge-rich)
-    
+- Heavily dependent on language and domain.
+- The summary may not include exactly the same sentences, so it is difficult to backtrack to the source sentences.
+- The most important information might get missed.
+- The number of sentences in the summary depends on the dataset the summarizer was trained on, so asking for exactly two may not hold.
 
-		-   Abstractive summary method generates the summary by interpreting the text using advanced NLU (Natural Language Understanding) techniques.
-		    
-		-   Includes rephrasing sentences, incorporating information from full text to create summaries alike human-written abstract.
-			    
+If every statement must be traceable to the source, choose extractive. If readers need fluent prose and you have data for the language and domain, abstractive gets closer to what a person would write.
 
-		  
-		-   #### Advantages
-		    
-	
-			-    Summary generated are more closer to human created summaries.      
-			   
-
-
-		-   #### Disadvantages
-		    
-	
-			-   Heavily dependent on language and domain.
-			    
-			-   Summary may not include exactly the same sentences, therefore, will be difficult to backtrack the source sentences for the same.
-			    
-			-   Most important information might get missed in summary.
-			    
-			-   Number of sentences in summary depends on the dataset on which it is trained.
-  
 ### References
-  
+
 -   [https://www.researchgate.net/publication/2955348_The_Challenges_of_Automatic_Summarization](https://www.researchgate.net/publication/2955348_The_Challenges_of_Automatic_Summarization)
-    
+
 -   [https://medium.com/luisfredgs/automatic-text-summarization-with-machine-learning-an-overview-68ded5717a25](https://medium.com/luisfredgs/automatic-text-summarization-with-machine-learning-an-overview-68ded5717a25)
-    
+
 -   [http://www.ijcse.com/docs/INDJCSE17-08-04-021.pdf](http://www.ijcse.com/docs/INDJCSE17-08-04-021.pdf)

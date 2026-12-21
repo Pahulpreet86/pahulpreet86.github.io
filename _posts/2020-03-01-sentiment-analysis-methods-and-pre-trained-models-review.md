@@ -8,40 +8,28 @@ description: "Sentiment Analysisis the process of identifying and categorizing o
 comments: false
 ---
 
-
 ## Sentiment Analysis
-It is the process of identifying and categorizing opinions expressed in a piece of text to determine whether the attitude of the writer towards a specific subject, product, etc. is positive, negative or neutral.
+Sentiment analysis is the process of identifying and categorizing the opinions expressed in a piece of text, to determine whether the writer's attitude towards a specific subject, product, etc. is positive, negative or neutral.
+
+We will hold one piece of text fixed, a short review of *Avengers: Infinity War*, and run it through three libraries to see what each one measures.
 
 ## Rules - Based Sentiment Analysis
-    
 
--   In this, a series of guidelines/rules are used to evaluate the sentiment expressed towards a particular entity (noun or pronoun) based on its nearness to known positive and negative words (adjectives and adverbs).
-    
+A rules-based system applies a series of guidelines to decide the sentiment expressed towards a particular entity (a noun or pronoun), based on its nearness to known positive and negative words (adjectives and adverbs).
 
-  
-
--   Following are the libraries that calculates sentiment score using Rules - Based method:
-    
+The following libraries calculate a sentiment score this way:
 
 ### 1.   Text Blob
-	    
 
--   It provides a simple API for diving into common natural language processing (NLP) tasks such as part-of-speech tagging, noun phrase extraction, sentiment analysis, classification, translation, and more.
-	    
-	
-		  
+-   TextBlob provides a simple API for common natural language processing (NLP) tasks such as part-of-speech tagging, noun phrase extraction, sentiment analysis, classification, translation, and more.
 
 #### Algorithm / Method for Sentiment Analysis:
-1.  TextBlob goes along finding words and phrases it can assign polarity and subjectivity to, and it averages them all together for longer text.
-		    		  
+1.  TextBlob walks through the text finding words and phrases it can assign a polarity and subjectivity to, and for longer text it averages them all together. So our review's score is the mean over the words it could score.
 
-2.  A dictionary of words (adjectives) and polarity scores (positive/negative) is created from the lexicon ([en-sentiment.xml](https://github.com/sloria/TextBlob/blob/dev/textblob/en/en-sentiment.xml), an XML document). The value for each word is a dictionary of part-of-speech tags. The value for each word POS-tag is a tuple with values for polarity (-1.0-1.0), subjectivity (0.0-1.0) and intensity (0.5-2.0).
-    
+2.  Those scores come from a dictionary of words (adjectives) built from the lexicon ([en-sentiment.xml](https://github.com/sloria/TextBlob/blob/dev/textblob/en/en-sentiment.xml), an XML document). The value for each word is a dictionary of part-of-speech tags, and the value for each word POS-tag is a tuple of polarity (-1.0 to 1.0), subjectivity (0.0 to 1.0) and intensity (0.5 to 2.0).
 
-  
+3.  The lexicon XML is based on the [WordNet3 lexical database](https://wordnet.princeton.edu/) of the English language, which contains about 150,000 words organized in over 115,000 synsets for a total of 207,000 word-sense pairs.
 
-3.  The Lexicon XML is based on [WordNet3 lexical database](https://wordnet.princeton.edu/) of the English language containing about 150,000 words organized in over 115,000 synsets for a total of 207,000 word-sense pairs.
-		    
 #### Code:
 		
 	from textblob import TextBlob
@@ -52,36 +40,21 @@ It is the process of identifying and categorizing opinions expressed in a piece 
 	Output:
 	Sentiment(polarity=0.39, subjectivity=1.0)
 
+The decisive line is `blob.sentiment`, which returns the averaged polarity and subjectivity. For our review that is a polarity of 0.39, moderately positive, and a subjectivity of 1.0, fully subjective.
+
 ### 2.   VADER (Valence Aware Dictionary and sEntiment Reasoner)
-    
 
+-   VADER is a lexicon and rule-based sentiment analysis tool that is specifically attuned to sentiments expressed in social media.
 
-
--   It is a lexicon and rule-based sentiment analysis tool that is specifically attuned to sentiments expressed in social media.
-
-
-
-
--   VADER works best when analysis is done at the sentence level (but it can work on single words or entire novels)
-
-
-
+-   VADER works best when the analysis is done at the sentence level, although it can work on single words or entire novels.
 
 #### Algorithm / Method for Sentiment Analysis:
-    
 
-1.  The compound score is computed by summing the valence scores of each word in the [lexicon](https://github.com/cjhutto/vaderSentiment/blob/master/vaderSentiment/vader_lexicon.txt), adjusted according to the rules, and then normalized to be between -1 (most extreme negative) and +1 (most extreme positive).
-    
+1.  The compound score is computed by summing the valence scores of each word found in the [lexicon](https://github.com/cjhutto/vaderSentiment/blob/master/vaderSentiment/vader_lexicon.txt), adjusting the sum according to the rules, and then normalizing it to lie between -1 (most extreme negative) and +1 (most extreme positive).
 
-  
+2.  The pos, neu and neg scores are ratios: the proportion of the text that falls in each category, so the three should add up to 1, or close to it after floating-point operations.
 
-2.  The pos, neu, and neg scores from VADER are ratios for proportions of text that fall in each category (so these should all add up to be 1... or close to it with float operation).
-    
-
-  
-
-3.  The VADER lexicon is an empirically validated by multiple independent human judges, VADER incorporates a "gold-standard" sentiment lexicon that is especially attuned to microblog-like contexts.
-    
+3.  The VADER lexicon was empirically validated by multiple independent human judges, giving a "gold-standard" sentiment lexicon that is especially attuned to microblog-like contexts.
 
 #### Code:
 	from vaderSentiment.vaderSentiment import SentimentIntensityAnalyzer 
@@ -93,36 +66,21 @@ It is the process of identifying and categorizing opinions expressed in a piece 
 	Output:
 	{'neg': 0.123, 'neu': 0.773, 'pos': 0.104, 'compound': -0.2439}
 
-
+Read `polarity_scores` against the TextBlob result. VADER treats 77.3% of the text as neutral, 12.3% as negative and 10.4% as positive, and the compound score comes out at -0.2439. The same review that TextBlob scored at +0.39 is now on the other side of zero: a different lexicon and different rules, and the sign flips.
 
 ## Machine Learning Based Sentiment Analysis
-    
 
--   The primary role of machine learning in sentiment analysis is to improve and automate the low-level text analytics functions that sentiment analysis relies on.
-    
+The primary role of machine learning in sentiment analysis is to improve and automate the low-level text analytics functions that sentiment analysis relies on. Instead of a hand-built lexicon, a model learns from labelled examples.
 
-  
+The following libraries use a pre-trained ML model to predict a sentiment score:
 
--   Following are libraries that use pre-trained ML model for calculation/prediction of sentiment score:
-    
-
-  
-	
 ### 1.   Flair
-	    
 
--   Flair’s sentiment classifier is based on a character-level LSTM neural network which takes sequences of letters and words into account when predicting.
-    
+-   Flair's sentiment classifier is based on a character-level LSTM neural network, which takes sequences of letters as well as words into account when predicting.
 
-  
+-   Because it reads characters, it can also predict a sentiment for out-of-vocabulary (OOV) words it has never seen before.
 
--   Advantages is that it can predict a sentiment for out-of-vocabulary (OOV) words that it has never seen before too.
-    
-
-  
-
--   The Flair sentiment analysis model is trained on IMDB [(Maas et al., 2011)](https://ai.stanford.edu/~amaas/data/sentiment/) dataset for binary sentiment classification containing 25,000 highly polarized movie reviews for training, and 25,000 for testing.
-    
+-   The Flair sentiment analysis model is trained on the IMDB [(Maas et al., 2011)](https://ai.stanford.edu/~amaas/data/sentiment/) dataset for binary sentiment classification, which contains 25,000 highly polarized movie reviews for training and 25,000 for testing.
 
 #### Code:
 	import flair
@@ -136,7 +94,10 @@ It is the process of identifying and categorizing opinions expressed in a piece 
 
 	Output:
 	[POSITIVE (0.9994151592254639)]
-			
+
+The decisive call is `flair_sentiment.predict(sentence)`, which attaches a label to the sentence object; `sentence.labels` reads it back. The output is a single class, POSITIVE, with a confidence of 0.9994, rather than a polarity on a continuous scale.
+
+So one review, three answers: TextBlob says +0.39, VADER says -0.2439, Flair says POSITIVE. Before you pick a library, decide what you need from the output. TextBlob gives a continuous polarity plus subjectivity. VADER is attuned to short social-media text and reports how much of it is neutral. Flair gives a binary label with a confidence, trained on movie reviews. Whichever you choose, run a handful of your own sentences through it first and check that the sign matches your reading.
 
 ### References
 

@@ -7,40 +7,37 @@ image: assets/images/pyldavis.png
 description: "Topic Modelling is used to extract topics from a collection of documents.The topics are fundamentally a cluster of similar words. This help in the understanding of hidden semantic structure between words of a large number of the extensive texts at an aggregate level."
 comments: false
 ---
-
-Topic Modelling is used to extract topics from a collection of documents.The topics are fundamentally a cluster of similar words. This help in the understanding of hidden semantic structure between words of a large number of the extensive texts at an aggregate level.
-
+Topic modelling extracts topics from a collection of documents. A topic is fundamentally a cluster of similar words, so the model exposes the hidden semantic structure between words across a large body of text at an aggregate level. LDAvis draws the model as two linked panels; reading them is a matter of knowing what each shape and colour encodes.
 
 **Inferring the LDA Model visually**:
 
 **Topic Bubble**:
--   The representation includes topics distribution in the 2-dimensional space (left side panel).These topics are represented in the form of bubbles.
 
--   The larger the bubble, the more frequent is the topic in the documents.
+The left panel places the topics in a 2-dimensional space, one bubble per topic.
 
--   A topic model with a low number of topics will have big non-overlapping bubbles, scattered throughout the chart whereas, the topic model with a high number of topics, will have many overlapping small size bubbles, clustered in the chart.
+-   The larger the bubble, the more frequent that topic is in the documents.
 
--   Distance between the topics is an approximation of semantic relationship between the topics.
-    
--   The topic which shares common words will be overlapping (closer in distance) in comparison to the non-overlapping topic.
-    
+-   Distance between bubbles approximates the semantic relationship between topics, so two topics that share common words sit closer together and overlap, while topics with little in common stay apart.
+
+-   The overall picture changes with the number of topics. A model with few topics shows big, non-overlapping bubbles scattered across the chart. A model with many topics shows many small bubbles, overlapping and clustered together.
 
 **Horizontal Bar Graph**:
 
--   The bar graph shows the frequency distribution of the words in the documents (color: blue).
-    
--   The red shaded area describes the frequency of each word given a topic.
-    
--   On selecting a topic (clicking on a topic bubble), top 10 words (with the red-shaded area) are shown.
-    
--   Hovering over the specific words (in the right panel), only the topic containing the words are visible. The size of the bubble in this scenario describes the weight age of the word on that topic. Higher the weight of the selected word, larger will be the size of the bubble.
-    
--   ***Re - Rank words in topics based on their frequency***: by varying λ lambda parameter.
-    
-	
-	Decreasing the lambda parameter, increase the weight of the ratio of the frequency of word given the topic / Overall frequency of the word in the documents.Important words for the given topic moves upward.
+The right panel shows words rather than topics, and it reacts to what you do on the left.
 
-  
+-   Each blue bar is the frequency of a word across all the documents.
+
+-   The red shaded area over it is the frequency of that same word given the selected topic.
+
+-   Suppose you click one bubble. The panel lists the top 10 words for that topic, each with its red-shaded area, so you can read off how much of the word's overall use belongs to this topic.
+
+-   Now hover over one of those words instead. The left panel changes: only the topics containing that word stay visible, and each bubble's size becomes the weight of the word on that topic. The higher the weight of the selected word, the larger the bubble.
+
+-   ***Re-rank words in topics based on their frequency***: by varying the λ (lambda) parameter.
+
+	Decreasing λ increases the weight of the ratio (frequency of the word given the topic) / (overall frequency of the word in the documents), so words that matter for this topic specifically move upward.
+
+So when a topic's top-10 list reads as generic words, lower λ and read it again before deciding what the topic is about. When the bubbles overlap heavily and cluster, consider whether the number of topics is too high.
 
 ### References
 
