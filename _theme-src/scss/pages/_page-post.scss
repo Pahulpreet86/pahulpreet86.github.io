@@ -9,6 +9,17 @@
       font-size: 42px;
     }
   }
+  .featured-figure {
+    margin: 0 0 32px;
+    figcaption {
+      margin-top: 10px;
+      font-family: $font-family-mono;
+      font-size: 12.5px;
+      line-height: 1.5;
+      text-align: center;
+      color: lighten($steel, 15%);
+    }
+  }
   .featured-image {
     display: block;
     width: 100%;
@@ -16,7 +27,6 @@
     object-fit: cover;
     border-radius: 10px;
     border: 1px solid $rule;
-    margin-bottom: 32px;
     @include media-breakpoint-up(md) {
       aspect-ratio: 21 / 9;
     }
