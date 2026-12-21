@@ -1,0 +1,88 @@
+.writing {
+  .writing-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+    margin-bottom: 18px;
+    .section-label {
+      margin-bottom: 0;
+    }
+  }
+  .rss-link {
+    font-family: $font-family-mono;
+    font-size: 13px;
+    color: $steel;
+    text-decoration: none;
+    &:hover {
+      color: $primary;
+      text-decoration: underline;
+    }
+  }
+}
+
+.post-list {
+  list-style: none;
+  margin: 0 0 40px;
+  padding: 0;
+}
+
+.post-card {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid $rule;
+  &:last-child {
+    border-bottom: 1px solid $rule;
+  }
+  .post-card-link {
+    display: block;
+    padding: 22px 0;
+    color: $black;
+    text-decoration: none;
+    &:hover {
+      text-decoration: none;
+      color: $black;
+      .post-card-title {
+        color: $primary;
+      }
+    }
+  }
+  .post-card-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    row-gap: 2px;
+    font-family: $font-family-mono;
+    font-size: 12.5px;
+    color: $steel;
+    margin-bottom: 8px;
+    > * {
+      white-space: nowrap;
+    }
+    .sep {
+      margin: 0 8px;
+      color: $rule-strong;
+    }
+    .post-card-category {
+      color: $primary-dark;
+    }
+  }
+  .post-card-title {
+    font-family: $font-family-heading;
+    font-size: 22px;
+    line-height: 1.25;
+    margin: 0 0 8px;
+    color: $black;
+    transition: color 0.15s ease;
+    @include media-breakpoint-up(md) {
+      font-size: 24px;
+    }
+  }
+  .post-card-excerpt {
+    font-size: 15.5px;
+    line-height: 1.6;
+    color: $steel;
+    margin: 0;
+  }
+}

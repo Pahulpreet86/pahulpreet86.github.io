@@ -8,11 +8,54 @@ bodyClass: "page-blog"
   <div class="row justify-content-center">
     <div class="col-12 col-md-9 col-lg-8">
 
-      <ul class="listrecent">
-        {% for post in site.posts %}
-        {% include postbox.html %}
+      <section class="hero">
+        <h1 class="hero-title">{{ site.hero.greeting }}</h1>
+        <p class="hero-tagline">{{ site.hero.tagline }}</p>
+        {% for paragraph in site.hero.bio %}
+        <p class="hero-bio">{{ paragraph }}</p>
         {% endfor %}
-      </ul>
+        <div class="hero-links">
+          {% for item in site.data.social %}
+          <a href="{{ item.link }}" title="{{ item.name }}" {% unless item.link contains 'mailto:' or item.link == '/feed.xml' %}target="_blank" rel="me noopener"{% endunless %}>{{ item.name }}</a>
+          {% endfor %}
+        </div>
+      </section>
+
+      <section class="explore">
+        <h2 class="section-label">Explore</h2>
+        <div class="explore-grid">
+          <a class="explore-card" href="#writing">
+            <div class="explore-card-head"><span class="kicker">Long-form</span><span class="count">{{ site.posts.size }}</span></div>
+            <h3>Blogs</h3>
+            <p>Essays on data engineering, machine learning, and enterprise architecture.</p>
+            <span class="cta">View blogs &rarr;</span>
+          </a>
+          <a class="explore-card" href="{{ '/papershelf' | relative_url }}">
+            <div class="explore-card-head"><span class="kicker">Research</span><span class="count">{{ site.papers.size }}</span></div>
+            <h3>Papershelf</h3>
+            <p>Papers I have read, with notes on the ones worth revisiting.</p>
+            <span class="cta">View papershelf &rarr;</span>
+          </a>
+          <a class="explore-card" href="{{ '/bookshelf' | relative_url }}">
+            <div class="explore-card-head"><span class="kicker">Reading list</span><span class="count">{{ site.books.size }}</span></div>
+            <h3>Bookshelf</h3>
+            <p>Books that shaped how I think about engineering and work.</p>
+            <span class="cta">View bookshelf &rarr;</span>
+          </a>
+        </div>
+      </section>
+
+      <section id="writing" class="writing">
+        <div class="writing-head">
+          <h2 class="section-label">Latest essays</h2>
+          <a class="rss-link" href="{{ '/feed.xml' | relative_url }}">RSS feed</a>
+        </div>
+        <ul class="post-list">
+          {% for post in site.posts %}
+          {% include post-card.html %}
+          {% endfor %}
+        </ul>
+      </section>
 
     </div>
   </div>

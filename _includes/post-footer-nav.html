@@ -1,0 +1,11 @@
+<div class="post-footer-nav">
+  <a class="home-button" href="{{ '/' | relative_url }}">&larr; Home</a>
+  <div class="prev-next">
+    {% if page.previous.url %}
+    <a class="prev" href="{{ page.previous.url | relative_url }}"><span class="label">Previous</span>{{ page.previous.title }}</a>
+    {% endif %}
+    {% if page.next.url %}
+    <a class="next" href="{{ page.next.url | relative_url }}"><span class="label">Next</span>{{ page.next.title }}</a>
+    {% endif %}
+  </div>
+</div>

@@ -1,0 +1,57 @@
+.hero {
+  padding-bottom: 36px;
+  margin-bottom: 36px;
+  border-bottom: 1px solid $rule;
+  .hero-title {
+    font-family: $font-family-heading;
+    color: $black;
+    font-size: 38px;
+    line-height: 1.15;
+    margin-bottom: 8px;
+    @include media-breakpoint-up(md) {
+      font-size: 48px;
+    }
+  }
+  .hero-tagline {
+    font-family: $font-family-mono;
+    font-size: 14px;
+    letter-spacing: 0.01em;
+    color: $primary-dark;
+    margin-bottom: 24px;
+    @include media-breakpoint-up(md) {
+      font-size: 15px;
+    }
+  }
+  .hero-bio {
+    font-size: 17px;
+    line-height: 1.7;
+    color: $steel;
+    margin-bottom: 16px;
+    @include media-breakpoint-up(md) {
+      font-size: 18px;
+    }
+  }
+  .hero-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 24px;
+    a {
+      display: inline-block;
+      padding: 8px 14px;
+      border: 1px solid $rule-strong;
+      border-radius: 999px;
+      font-family: $font-family-mono;
+      font-size: 13px;
+      color: $black;
+      text-decoration: none;
+      transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+      &:hover {
+        border-color: $primary;
+        color: $primary;
+        background: $white-offset;
+        text-decoration: none;
+      }
+    }
+  }
+}

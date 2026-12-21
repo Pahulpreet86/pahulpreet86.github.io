@@ -13,4 +13,19 @@ GitHub Pages' default Jekyll builder can't compile. After editing anything under
 npx sass _theme-src/scss/style.scss assets/css/style.css --style=compressed --no-source-map
 ```
 
-and commit the regenerated `assets/css/style.css`.
+and commit the regenerated `assets/css/style.css`. Use Dart Sass **1.x** (e.g. 1.109); Dart Sass 2.x removed the
+legacy colour functions that the vendored Bootstrap 5.3 source still calls, so the build fails there.
+
+## Home page
+
+The hero copy (greeting, tagline, bio paragraphs) lives under `hero:` in `_config.yml`. Social links come from
+`_data/social.json`. The Explore cards pull their counts from `site.posts`, `site.papers` and `site.books`.
+
+## Local preview
+
+Without Bundler, the vendored gems still work with the system Ruby:
+
+```
+JEKYLL_NO_BUNDLER_REQUIRE=true GEM_HOME=$PWD/vendor/bundle/ruby/2.7.0 GEM_PATH=$PWD/vendor/bundle/ruby/2.7.0 \
+  ruby vendor/bundle/ruby/2.7.0/bin/jekyll serve
+```

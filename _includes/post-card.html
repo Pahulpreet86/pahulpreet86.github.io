@@ -1,0 +1,16 @@
+<!-- begin post card -->
+<li class="post-card">
+  <a class="post-card-link" href="{{ post.url | relative_url }}">
+    <div class="post-card-meta">
+      {% if post.categories.size > 0 %}<span class="post-card-category">{{ post.categories | first }}</span><span class="sep">&middot;</span>{% endif %}
+      <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%b %d, %Y" }}</time>
+      <span class="sep">&middot;</span>
+      <span>{% include read-time.html content=post.content %}</span>
+    </div>
+    <h3 class="post-card-title">{{ post.title }}</h3>
+    {% if post.description %}
+    <p class="post-card-excerpt">{{ post.description | strip_html | truncate: 160 }}</p>
+    {% endif %}
+  </a>
+</li>
+<!-- end post card -->

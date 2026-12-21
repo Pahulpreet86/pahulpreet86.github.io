@@ -36,6 +36,14 @@ defaults:
     values:
       layout: "note"
 
+# Home page hero (edit freely)
+hero:
+  greeting: "Hey, I am Pahul"
+  tagline: "data engineering, analytics, and applied AI."
+  bio:
+    - "I am a data engineer and analyst who builds data-driven applications. I care about the plumbing behind good decisions: clean pipelines, well-defined metrics, and systems that stay understandable as they grow."
+    - "I write here to think out loud — notes on data science, machine learning, enterprise architecture, and the practical application of scientific methods to real-world data."
+
 # Authors
 authors:
   Pahul Preet Singh Kohli:

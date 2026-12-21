@@ -10,6 +10,8 @@ $black: #2f2f41;
 $white: #ffffff;
 $white-offset: #fff6f8;
 $steel: #5c5a5a;
+$rule: #ececec;          // hairline borders / dividers
+$rule-strong: #d9d9d9;   // pill + card borders
 
 // Links
 $link-color: $primary;
@@ -20,6 +22,7 @@ $link-hover-decoration: underline;
 // Fonts
 $font-family-base: Helvetica, Arial, sans-serif, -apple-system;
 $font-family-heading: "Playfair Display", serif, -apple-system;
+$font-family-mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
 
 // Footer
 $footer-background-color: $primary;
@@ -71,6 +74,9 @@ $sub-footer-text-color: $white;
 @import "components/meta";
 @import "components/prevnext";
 @import "components/section-title";
+@import "components/hero";
+@import "components/explore";
+@import "components/post-card";
 
 // Pages
 @import "pages/page-blog";

@@ -1,7 +1,24 @@
 .post-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  row-gap: 2px;
+  font-family: $font-family-mono;
   color: $steel;
-  font-size: 14px;
-  text-transform: uppercase;
-  letter-spacing: 0.03em;
-  margin-bottom: 20px;
+  font-size: 13px;
+  letter-spacing: 0.01em;
+  margin-bottom: 24px;
+  > * {
+    white-space: nowrap;
+  }
+  .sep {
+    margin: 0 6px;
+    color: $rule-strong;
+  }
+  a {
+    color: $steel;
+    &:hover {
+      color: $primary;
+    }
+  }
 }

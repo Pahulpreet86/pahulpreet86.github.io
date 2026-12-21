@@ -1,0 +1,80 @@
+.section-label {
+  font-family: $font-family-mono;
+  font-size: 13px;
+  font-weight: normal;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: $steel;
+  margin: 0 0 18px;
+}
+
+.explore {
+  margin-bottom: 48px;
+}
+
+.explore-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  @include media-breakpoint-up(md) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.explore-card {
+  display: flex;
+  flex-direction: column;
+  padding: 18px 18px 16px;
+  border: 1px solid $rule;
+  border-radius: 10px;
+  background: #ffffff;
+  color: $black;
+  text-decoration: none;
+  transition: border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+  &:hover {
+    border-color: $primary;
+    text-decoration: none;
+    color: $black;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(47, 47, 65, 0.06);
+    .cta {
+      color: $primary;
+    }
+  }
+  .explore-card-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 10px;
+    font-family: $font-family-mono;
+    font-size: 12px;
+    .kicker {
+      color: $primary-dark;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .count {
+      color: $steel;
+    }
+  }
+  h3 {
+    font-family: $font-family-heading;
+    font-size: 22px;
+    line-height: 1.2;
+    margin: 0 0 8px;
+    color: $black;
+  }
+  p {
+    font-size: 14px;
+    line-height: 1.55;
+    color: $steel;
+    margin: 0 0 14px;
+    flex-grow: 1;
+  }
+  .cta {
+    font-family: $font-family-mono;
+    font-size: 13px;
+    color: $steel;
+    transition: color 0.15s ease;
+  }
+}
