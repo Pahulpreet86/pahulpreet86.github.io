@@ -13,6 +13,9 @@ The **Proof of Concept (POC) template** is how we evaluate the business value of
 
 Suppose the idea is a one-tap button that lets a restaurant's regulars repeat their last order. We take it through the template.
 
+{% include diagram.html name="poc-template" caption="Figure 1. The five stages of the POC template end in a single stakeholder decision." %}
+
+
 **Product Rationale** - We specify the target market, the customers' pain points, and the requirement of the product that can alleviate them. Here the market is regulars at independent restaurants, the pain point is re-entering the same order every visit, and the requirement is a way to repeat a past order.
 
 **Solution Ideation** - We conceptualise the right solution for those pain points, one that is both technologically feasible and within the business resources assigned to spend. A button that replays the customer's last order qualifies; a full recommendation engine might not fit the resources.

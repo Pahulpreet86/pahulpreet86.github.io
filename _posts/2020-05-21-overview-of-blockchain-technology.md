@@ -64,7 +64,10 @@ Each block has a hash value generated from its header, and each header has a pre
 
 **Fig. 4.** Blockchain
 
+
 ![image]({{ site.baseurl }}/assets/images/image5.png)
+
+{% include diagram.html name="blockchain-link" caption="Figure 5. Each header carries the previous block's hash, so editing one transaction breaks every later link." %}
 
 
 Every node in the network maintains a local copy of the blockchain, starting from the first block, the genesis block. When a node receives a block from the network, it verifies the block first and then adds it to its existing chain. To verify, the node examines the previous hash field of the new block's header. If following that field leads back through the chain to the hash of the genesis block, the node adds the new block, because it is a child of the same genesis block.

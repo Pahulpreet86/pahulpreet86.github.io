@@ -15,6 +15,8 @@ A **graph database** is a NoSQL database that uses nodes to store data entities 
 
 To compare the kinds of graph database, we hold one tiny graph fixed. Suppose two people, Asha and Ravi, both work at a company called Acme: three entities and two "works at" relationships.
 
+{% include diagram.html name="graph-models" caption="Figure 1. The same fact in a property graph, a triple store and a hypergraph." %}
+
 ## Types of Graph Databases
 
 ### True Graph Database / Property Graphs

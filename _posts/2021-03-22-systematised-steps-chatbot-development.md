@@ -14,6 +14,9 @@ Several tools let you build a chatbot and deploy it on a website with little eff
 
 Like any software project, a chatbot goes through a series of standard steps that guide its development and help improve it after release. There are six. To keep them concrete, suppose a furniture brand wants a bot on its site, and we follow that one bot through all six steps.
 
+{% include diagram.html name="chatbot-steps" caption="Figure 1. The six steps, with live interaction data feeding back into the storyboard." %}
+
+
 **1. Define the objective for the chatbot**  
 First we define what we want the bot to do. Common objectives are to create leads, drive sales, improve online brand presence, fill out surveys, and direct users to the brand's website. Our furniture bot has one objective: create leads.
 

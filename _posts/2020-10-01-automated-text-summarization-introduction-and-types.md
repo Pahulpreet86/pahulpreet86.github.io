@@ -15,6 +15,9 @@ Suppose we hand a summarizer a five-paragraph article about a new rail line and 
 
 Approaches to the problem fall into two broad groups.
 
+{% include diagram.html name="summarization-types" caption="Figure 1. Extractive methods copy source sentences; abstractive methods write new ones and need a knowledge base." %}
+
+
 1. **Knowledge-poor** approaches depend on solutions that are independent of language and domain.
 
 2. **Knowledge-rich** approaches rely significantly on a knowledge base, rules and laws that must be obtained and preserved, and that are specific to a particular language and domain.

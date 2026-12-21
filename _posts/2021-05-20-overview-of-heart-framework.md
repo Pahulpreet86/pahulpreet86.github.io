@@ -44,6 +44,9 @@ Task Success describes the traditional metrics of user experience: efficiency, e
 
 HEART gives us the categories. Goals - Signals - Metrics turns a category into a number on a dashboard.
 
+{% include diagram.html name="heart-flow" caption="Figure 1. A HEART category gives the goal its frame; Goals → Signals → Metrics turns it into a number." %}
+
+
 **Goals**
 
 We articulate the goals of the product or feature. Every user-centered metric is attached to a goal and tracks progress towards it. This step includes identifying the goals of the product or feature, identifying what users need to accomplish, stating what the redesign is trying to achieve, and using the HEART Framework for articulation. For our feature, users need to get a note to a colleague without leaving the app: an Engagement goal and a Task Success goal.

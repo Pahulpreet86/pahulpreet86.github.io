@@ -13,6 +13,8 @@ Sentiment analysis is the process of identifying and categorizing the opinions e
 
 We will hold one piece of text fixed, a short review of *Avengers: Infinity War*, and run it through three libraries to see what each one measures.
 
+{% include diagram.html name="sentiment-tools" caption="Figure 1. One review scored by three tools produces three differently scaled outputs." %}
+
 ## Rules - Based Sentiment Analysis
 
 A rules-based system applies a series of guidelines to decide the sentiment expressed towards a particular entity (a noun or pronoun), based on its nearness to known positive and negative words (adjectives and adverbs).

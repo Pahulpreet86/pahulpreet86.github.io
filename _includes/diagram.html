@@ -1,0 +1,8 @@
+{%- comment -%}
+Usage: {% include diagram.html name="heart-flow" caption="Figure 1. ..." %}
+Inlines _includes/diagrams/<name>.svg inside the standard figure.diagram frame.
+{%- endcomment -%}
+<figure class="diagram diagram-wide">
+  {% include diagrams/{{ include.name }}.svg %}
+  {% if include.caption %}<figcaption>{{ include.caption }}</figcaption>{% endif %}
+</figure>

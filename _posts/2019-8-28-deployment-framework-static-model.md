@@ -10,6 +10,9 @@ comments: false
 
 A static model is trained offline. We train it exactly once and then use that trained model for a while. Suppose we train one on a laptop to predict a delivery time from an order's features; the question is how it gets from the laptop to the server that answers requests.
 
+{% include diagram.html name="deployment-flow" caption="Figure 1. The model is trained once, written to a file, and loaded by a server that must replicate the same pre-processing." %}
+
+
 **Separate Training from the Server:**
 
 -   Training happens on the local machine. Once the model is complete, we save it and transfer it to the server, which uses it to make live predictions.
