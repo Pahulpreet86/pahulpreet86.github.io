@@ -5,41 +5,14 @@ permalink: /about
 comments: false
 ---
 
-I am a founding engineer with 8+ years of experience building AI, data and cloud products from concept to production. I sit at the intersection of engineering, product and the business: I partner with customers to find the problem worth solving, design the system, build it, and stay accountable for what it does in production.
+I am a founding engineer. For the past eight years I have built AI, data and cloud products from the first customer conversation through to production, and stayed accountable for how they behave once real users depend on them.
 
-## What I am working on
+Most of that time has been spent in early-stage teams where the engineer is also the product person. I have built LLM-driven intelligence platforms for market research and asset management, designed cloud data platforms and medallion-style warehouses on AWS and Azure, and shipped agentic workflows that turn web, CRM and marketing data into decisions people actually act on. Along the way I have led SOC 2 Type II and GDPR readiness, because trust is part of the product.
 
-Currently I am a founding engineer at a stealth AI startup.
+Before the AI work, I was a data engineer and analyst: KPI frameworks and user segmentation for an ed-tech platform, a blockchain-based supply-chain traceability system, NLP pipelines for media intelligence, and a machine-learning pricing engine for used cars. That mix taught me to care about the plumbing behind good decisions — clean pipelines, well-defined metrics, and systems that stay understandable as they grow.
 
-From 2022 to 2026 I was a founding engineer at **Bloom AI**, where I:
+I hold a postgraduate degree in Artificial Intelligence and Machine Learning from the University of Hyderabad and a B.Tech in Electronics and Communications Engineering. I have published three papers, on stock-market prediction with machine learning, on the acceptability of mental-health facilities in India, and on machine learning for disease prediction.
 
-- Built **DYSTL** from the ground up — an LLM-driven market and company intelligence platform deployed on the cloud to deliver actionable business insights.
-- Built **VantEdge**, an intelligence platform for asset management firms, using vector databases, LLMs, reranking pipelines and guardrails to surface emerging trends and investment opportunities.
-- Led the end-to-end product lifecycle for DYSTL, VantEdge and **SynthBI**, from customer discovery and roadmap definition to production deployment.
-- Architected and scaled the data and insights platforms, improving data delivery efficiency by ~30% through pipeline optimisation and automation.
-- Led the implementation of cloud-native data warehouses and medallion architectures on AWS and Azure for marketing and sales analytics.
-- Built AI-driven engagement intelligence integrating Adobe, Salesforce and third-party data, and a Claude-powered content intelligence agent that produces competitive insights and automated executive reports.
-- Led **SOC 2 Type II** and **GDPR** readiness across the AI and data products.
-
-## Before that
-
-- **Zenius** (data engineer): KPI frameworks built on HEART, need-based user segmentation with JTBD, a multi-layer data warehouse and ETL/ELT pipelines, and A/B testing for product decisions.
-- **ripe.io** (data engineering consultant): an IoT-enabled supply-chain platform on Corda blockchain for end-to-end product traceability.
-- **MWG** (data engineer): AWS data architecture for a B2B media-intelligence SaaS using NLP to track, filter and recommend news, plus an automated Tamil speech-to-text pipeline on GCP.
-- **CarToq** (data analyst): the TRUE PRICE used-car pricing engine, an NER tagging system, English→Hindi article translation automation, and revenue optimisation across Google AdX, SEO and SEM.
-- Earlier roles at Omdena, CSIR-URDIP and AdmitKard spanning predictive modelling, survey research and a student-facing chatbot.
-
-## Research
-
-- *Stock Market Prediction Using Machine Learning Algorithms*
-- *Acceptability of Mental Health Facilities and De-addiction Centers in India* — Journal of Experimental Neuroscience
-- *Application of Machine Learning in Disease Prediction*
-
-## Education
-
-- Postgraduate degree, Artificial Intelligence & Machine Learning — University of Hyderabad
-- B.Tech, Electronics and Communications Engineering — Bharati Vidyapeeth's College of Engineering
-
-## Elsewhere
+I write here to think out loud about enterprise architecture, data governance, LLM systems and the trade-offs that only show up in production.
 
 [LinkedIn](https://www.linkedin.com/in/pahul-preet-singh-kohli/) · [GitHub](https://github.com/pahulpreet86) · [Email](mailto:pahulpreet86@gmail.com)

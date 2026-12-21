@@ -3,7 +3,7 @@ layout: post
 title: "The Modular Enterprise Shift"
 author: Pahul Preet Singh Kohli
 categories: [Enterprise Architecture, AI, Data Governance]
-image: research/modular-enterprise-shift/hero.jpg
+image: research/modular-enterprise-shift/modular-enterprise-hero.jpg
 description: "From Monolithic SaaS to an Enterprise-Owned, AI-Ready Architecture"
 comments: false
 ---
