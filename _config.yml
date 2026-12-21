@@ -1,7 +1,7 @@
 # Site
 name: "Pahul Preet Singh Kohli"
 title: "Pahul Preet Singh Kohli"
-description: "Personal Technical Blog on Data Science, Artificial Intelligence, Machine Learning, Deep Learning, Business and Digital Marketing."
+description: "Pahulpreet Singh Kohli — founding engineer building AI, data and cloud products. Essays on enterprise architecture, data platforms, LLM systems and the trade-offs behind production systems."
 logo: 'assets/images/logo.png'
 favicon: 'assets/images/logo.png'
 baseurl: ''
@@ -39,10 +39,11 @@ defaults:
 # Home page hero (edit freely)
 hero:
   greeting: "Hey, I am Pahul"
-  tagline: "data engineering, analytics, and applied AI."
+  tagline: "applied ai, data platforms, and enterprise architecture. founding engineer."
   bio:
-    - "I am a data engineer and analyst who builds data-driven applications. I care about the plumbing behind good decisions: clean pipelines, well-defined metrics, and systems that stay understandable as they grow."
-    - "I write here to think out loud — notes on data science, machine learning, enterprise architecture, and the practical application of scientific methods to real-world data."
+    - "I am a founding engineer with 8+ years building AI, data and cloud products from first conversation to production. Currently I am building at a stealth AI startup. Before that I spent four and a half years at Bloom AI, where I built DYSTL (an LLM-driven market and company intelligence platform), VantEdge (an intelligence platform for asset managers built on vector search, reranking pipelines and guardrails) and SynthBI, and led SOC 2 Type II and GDPR readiness across our AI and data products."
+    - "Earlier I was a data engineer at Zenius, consulted on a Corda-based supply-chain traceability platform for ripe.io, designed the AWS data architecture for a B2B media-intelligence SaaS at MWG, and built the NER, translation and used-car pricing systems at CarToq. I hold a postgraduate degree in AI & ML from the University of Hyderabad and have three published papers."
+    - "I write here to think out loud about enterprise architecture, data governance, LLM systems and the trade-offs that only show up in production."
 
 # Authors
 authors:
@@ -51,7 +52,7 @@ authors:
     display_name: Pahul Preet Singh Kohli
     email: pahulpreet86@gmail.com
     linkedin: https://www.linkedin.com/in/pahul-preet-singh-kohli/
-    description: "Data Analyst / Data Engineer, Building Data-Driven Applications"
+    description: "Founding Engineer — building AI, data and cloud products from concept to production"
 
 
 

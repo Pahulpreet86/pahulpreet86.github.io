@@ -12,11 +12,11 @@ permalink: "/categories.html"
       <div class="section-title" id="{{ category[0] | replace: ' ', '-' }}">
         <h2>Category: <span>{{ category[0] }}</span></h2>
       </div>
-      <ul class="listrecent">
+      <ul class="post-list">
         {% assign pages_list = category[1] %}
         {% for post in pages_list %}
         {% if post.title != null %}
-        {% include postbox.html %}
+        {% include post-card.html %}
         {% endif %}
         {% endfor %}
       </ul>

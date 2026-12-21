@@ -33,7 +33,7 @@ bodyClass: "page-blog"
         {% endfor %}
         <li class="postbox">
           {% if note %}
-          <span class="postbox-date">{{ paper.date | date: "%b %d, %Y" }}</span> : <a href="{{ note.url | relative_url }}">Paper Notes - {{ paper.title }}</a>
+          <span class="postbox-date">{{ paper.date | date: "%b %d, %Y" }}</span> <a href="{{ note.url | relative_url }}">Paper Notes - {{ paper.title }}</a>
           {% else %}
           <a href="{{ paper.link }}" target="_blank" rel="noopener">{{ paper.title }}</a>
           {% endif %}

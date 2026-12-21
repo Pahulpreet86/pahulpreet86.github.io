@@ -14,9 +14,9 @@
     border-radius: 20px;
     background: $white-offset;
     color: $primary-dark;
+    font-family: $font-family-mono;
     font-size: 12px;
-    text-transform: uppercase;
-    letter-spacing: 0.03em;
+    letter-spacing: 0.02em;
     text-decoration: none;
     &:hover {
       background: $primary;
@@ -28,9 +28,15 @@
 
 .notes-tag {
   display: inline-block;
-  margin-right: 6px;
-  color: $primary;
-  font-size: 0.9em;
+  margin-right: 8px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: $white-offset;
+  color: $primary-dark;
+  font-family: $font-family-mono !important;
+  font-size: 11px !important;
+  letter-spacing: 0.04em;
+  vertical-align: middle;
   text-decoration: none;
   &:hover {
     text-decoration: underline;

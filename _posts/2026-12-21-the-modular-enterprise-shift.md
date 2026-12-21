@@ -3,7 +3,7 @@ layout: post
 title: "The Modular Enterprise Shift"
 author: Pahul Preet Singh Kohli
 categories: [Enterprise Architecture, AI, Data Governance]
-image: research/modular-enterprise-shift/architecture.png
+image: research/modular-enterprise-shift/hero.jpg
 description: "From Monolithic SaaS to an Enterprise-Owned, AI-Ready Architecture"
 comments: false
 ---
@@ -86,9 +86,10 @@ Enterprises retain control over their data, swap components without retraining t
 
 **The interface is consolidating. The execution layer is standardizing.**
 
-![The three layers of a modular enterprise]({{ '/research/modular-enterprise-shift/architecture.png' | relative_url }})
-
-*Figure 1. The three layers of a modular enterprise.*
+<figure class="diagram">
+  <img src="{{ '/research/modular-enterprise-shift/architecture.png' | relative_url }}" alt="The three layers of a modular enterprise" width="1036" height="768">
+  <figcaption>Figure 1. The three layers of a modular enterprise.</figcaption>
+</figure>
 
 ## Governance starts at the data layer
 
@@ -134,9 +135,10 @@ Can you export its history? Can you run its rules outside the vendor’s platfor
 
 Because governance flows bottom-up. You can't make it work top-down. The Modular Acceleration Framework is SPAR, built one domain at a time.
 
-![SPAR readiness criteria for SaaS tools and AI agents]({{ '/research/modular-enterprise-shift/spar.png' | relative_url }})
-
-*Figure 2. SPAR readiness criteria for SaaS tools and AI agents.*
+<figure class="diagram diagram-wide">
+  <img src="{{ '/research/modular-enterprise-shift/spar.png' | relative_url }}" alt="SPAR readiness criteria for SaaS tools and AI agents" width="1602" height="471">
+  <figcaption>Figure 2. SPAR readiness criteria for SaaS tools and AI agents.</figcaption>
+</figure>
 
 **Semantic: Own the meaning.** Define every core entity and metric once, in a version-controlled semantic layer. Vendors map to your definitions. They don't get to redefine them.
 

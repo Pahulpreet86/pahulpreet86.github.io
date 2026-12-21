@@ -12,9 +12,9 @@ bodyClass: "page-blog"
         <h1>{{ page.type | capitalize }}: <span>{{ page.title }}</span></h1>
       </div>
 
-      <ul class="listrecent">
+      <ul class="post-list">
         {% for post in page.posts %}
-        {% include postbox.html %}
+        {% include post-card.html %}
         {% endfor %}
       </ul>
 

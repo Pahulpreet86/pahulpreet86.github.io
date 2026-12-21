@@ -22,12 +22,13 @@
     color: $steel;
   }
   h1 {
-    font-family: $font-family-base;
+    font-family: $font-family-heading;
     font-size: 34px;
     line-height: 1.26;
     font-weight: normal;
     margin-top: 30px;
     margin-bottom: 20px;
+    color: $black;
   }
   h2 {
     font-family: $font-family-heading;
@@ -46,16 +47,30 @@
     margin-top: 32px;
     color: $black;
   }
-  // Italic-only paragraph directly after an image = figure caption
-  img + em,
-  p > img:only-child + em {
-    display: block;
-  }
-  p:has(> img:only-child) + p:has(> em:only-child) {
-    margin-top: -10px;
-    text-align: center;
-    font-size: 14px;
-    color: lighten($steel, 15%);
+  figure.diagram {
+    margin: 36px auto;
+    padding: 18px;
+    max-width: 640px;
+    border: 1px solid $rule;
+    border-radius: 10px;
+    background: #fafafa;
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      margin: 0;
+    }
+    figcaption {
+      margin-top: 12px;
+      font-family: $font-family-mono;
+      font-size: 12.5px;
+      line-height: 1.5;
+      text-align: center;
+      color: lighten($steel, 15%);
+    }
+    &.diagram-wide {
+      max-width: none;
+    }
   }
   code {
     font-family: $font-family-mono;
