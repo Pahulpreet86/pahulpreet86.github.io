@@ -37,4 +37,4 @@ Replay the instruction with all four in place. Semantic: "customer" resolves to 
 
 Now remove one layer and watch what the next inherits. Without the semantic layer, the ontology relates things that are not consistently defined, so it walks from the wrong customer. Without the ontology, the context layer retrieves fragments that mention the right name and the wrong account. Without permissions on actions, perfect retrieval still ends in an unguarded write.
 
-You will need all four eventually. The decision is sequencing. Before adding retrieval or actions to an agent, check whether the entities it acts on have one owned definition. If they do not, every layer above will be precise about something nobody has agreed on. Semantics first. Then relationships. Then retrieval. Then action.
+You will need all four eventually. The decision is sequencing. Before adding retrieval or actions to an agent, check whether the entities it acts on have one owned definition. If they do not, every layer above will be precise about something nobody has agreed on. Build semantics first, then relationships, then retrieval, then action.

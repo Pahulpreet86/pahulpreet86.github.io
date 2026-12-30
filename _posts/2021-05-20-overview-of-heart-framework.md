@@ -14,7 +14,7 @@ The **HEART Framework** was designed by Google to focus on a few primary user me
 
 **Need for the Framework**
 
-As more products and services are deployed on the web, evaluating customer engagement on a wide scale becomes a non-trivial challenge. User-centered metrics for web applications are necessary to track progress and direct product decisions.
+As more products and services are deployed on the web, evaluating customer engagement at scale gets harder. User-centered metrics for web applications are necessary to track progress and direct product decisions.
 
 To make each letter concrete, suppose a notes app ships a feature that lets a user share a note with a colleague. We measure that one feature.
 
@@ -26,7 +26,7 @@ Happiness metrics are attitudinal in nature. They relate to the subjective aspec
 
 **E - Engagement**
 
-Engagement describes the level of engagement with the product or feature. Its metrics refer to frequency, intensity and depth of interaction over a period of time, generally reported as averages, ratios or percentages. For sharing: the average number of notes shared per user per week.
+Engagement describes how much users interact with the product or feature. Its metrics refer to frequency, intensity and depth of interaction over a period of time, generally reported as averages, ratios or percentages. For sharing: the average number of notes shared per user per week.
 
 **A - Adoption**
 

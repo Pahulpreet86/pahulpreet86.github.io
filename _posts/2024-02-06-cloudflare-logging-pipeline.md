@@ -15,7 +15,7 @@ This is also where the first limit applies. If the service starts printing too f
 
 ## How does the line leave the machine?
 
-syslog-ng runs on the machine and implements the BSD syslog protocol. It reads our line from journald, applies rate limiting and rewriting rules, adds common fields, wraps the result in JSON and forwards it to Cloudflare's core data centers. So the line that leaves the machine is no longer the raw text the service printed; it is a JSON object carrying the fields that every downstream consumer can rely on.
+syslog-ng runs on the machine and implements the BSD syslog protocol. It reads our line from journald, applies rate limiting and rewriting rules, adds common fields, wraps the result in JSON and forwards it to Cloudflare's core data centers. The line that leaves the machine is a JSON object carrying the fields every downstream consumer can rely on, not the raw text the service printed.
 
 There is a second way into syslog-ng. journald keeps a global order across every service on the machine, and that ordering costs throughput. A service that needs more can write to a Unix domain socket instead and bypass journald, giving up the global ordering for higher throughput.
 
@@ -35,6 +35,6 @@ Kafka partitions the stream by host and service name. Our line shares a partitio
 
 From Kafka the line is consumed into one of two storage backends. Elasticsearch is a 90-node cluster split into master, data and HTTP nodes. ClickHouse is a 10-node cluster used for service logs. Which one our line reaches depends on what it is, but by this point it is JSON with common fields, so either backend can index it without caring which service printed it.
 
-Replay the whole path. stdout, journald on the machine, syslog-ng adds fields and wraps JSON, two copies to log-a and log-b, Kafka buffers for up to eight hours, then Elasticsearch or ClickHouse. Each hop exists to absorb one failure: a flooding service, a slow machine, a lost data center, a consumer outage.
+End to end, the path is stdout, journald on the machine, syslog-ng adds fields and wraps JSON, two copies to log-a and log-b, Kafka buffers for up to eight hours, then Elasticsearch or ClickHouse. Each hop exists to absorb one failure: a flooding service, a slow machine, a lost data center, a consumer outage.
 
 The check you can run on your own pipeline is the eight-hour question. Stop the consumer that writes to your search cluster and ask how long before lines are dropped. If the answer is measured in minutes, you have a transport, not a buffer, and the first long outage will tell you which lines you cared about.

@@ -23,11 +23,11 @@ Trace the carton under lazy refresh. A customer searches in the morning, the sto
 
 ## Where does a second model go?
 
-Suppose the team trains a new availability model and wants to test it against the current one. Each model's score gets its own column in the table, so the carton's row now carries two scores and no SQL join changes. A service-level config maps each model to its column. Feature flags map each experiment to a column, with control columns alongside, so an A/B test is a flag change rather than a schema change. The whole framework is config-based.
+Suppose the team trains a new availability model and wants to test it against the current one. Each model's score gets its own column in the table, so the carton's row now carries two scores and no SQL join changes. The whole framework is config-based. A service-level config maps each model to its column, and feature flags map each experiment to a column, with control columns alongside, so an A/B test is a flag change rather than a schema change.
 
 ## How does a score become a decision?
 
-A score is not a decision. The storefront needs a threshold: at or above it the carton is treated as available, below it the customer is warned or the item is held back. Raise the threshold and fewer items are selected but more of them are found; lower it and the reverse. Instacart needed specific operating points on that selection–found-rate curve, so it built a Deltas Framework.
+The storefront needs a threshold: at or above it the carton is treated as available, below it the customer is warned or the item is held back. Raise the threshold and fewer items are selected but more of them are found; lower it and the reverse. Instacart needed specific operating points on that selection–found-rate curve, so it built a Deltas Framework.
 
 The Threshold Resolver sets a base threshold per model, found through experimentation. Deltas Application then adjusts the base with fixed deltas computed at runtime, cumulatively, for segments. Our carton's store falls into some segments, each contributes its delta, and the sum of base and deltas is the threshold the carton is judged against.
 

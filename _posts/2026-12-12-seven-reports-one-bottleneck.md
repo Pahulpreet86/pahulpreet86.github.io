@@ -7,9 +7,9 @@ description: "Seven AI reports this year agree the blocker is the operating mode
 comments: false
 ---
 
-Seven AI reports were published this year by large consultancies and model labs, and they agree on the blocker. It is not talent and it is not models. It is the operating model. Agentic AI stalls on undefined decision rights, unmapped accountability and weak data governance, and the firms that scaled did governance and data first and treated the agent as the last mile.
+Seven AI reports were published this year by large consultancies and model labs, and they agree that the blocker is the operating model rather than talent or models. Agentic AI stalls on undefined decision rights, unmapped accountability and weak data governance, and the firms that scaled did governance and data first and treated the agent as the last mile.
 
-That matches what I see, and the clearest way to show why is to follow one domain through both orders. Take vendor management.
+That matches what I see. To show why, I'll follow one domain, vendor management, through both orders.
 
 ## Chat first, agents next, governance later
 
@@ -17,7 +17,7 @@ Suppose Procurement wants an agent. The programme starts where most do: a chat i
 
 The list is wrong, though not obviously. Legal holds contracts under its own vendor IDs, Procurement's tool holds them under another, and the ERP has a third set of supplier numbers. The same vendor appears as three records, two with expiry dates. The agent picks one, because nobody has decided which is authoritative. The buyer, who knows the vendors, quietly corrects the list in her head.
 
-Next the programme adds actions. The agent drafts renewal notices and raises purchase requisitions. Now the undefined things start to matter, because the agent is doing rather than answering. Who approves a renewal above a threshold? The agent cannot find a rule, so it drafts everything. Is the agent allowed to read the pricing schedule from a competing bid when it summarises a contract? Nobody tagged that field, so it reads it. A notice goes out under the wrong entity name, the one from the Legal record.
+Next the programme adds actions. The agent drafts renewal notices and raises purchase requisitions. Now the undefined things start to matter, because the agent is acting on its answers. Who approves a renewal above a threshold? The agent cannot find a rule, so it drafts everything. Is the agent allowed to read the pricing schedule from a competing bid when it summarises a contract? Nobody tagged that field, so it reads it. A notice goes out under the wrong entity name, the one from the Legal record.
 
 Then governance arrives, "later", as a review. Security asks who owns "vendor". Three teams say they do. Finance asks where the agent's requisitions are recorded, and the answer is in the agent's own logs. The programme pauses to sort out ownership, and the pause becomes the stall. You get demos quickly and production never, because each layer was built on something undefined below it.
 
@@ -37,6 +37,6 @@ Readiness last. Only when the first three hold does the domain open to agents. T
 
 Replay the two requests. "Which vendors expire next quarter" returns one vendor per row, each with the date the owner would give you. "Draft the renewal notice" produces a document under the authoritative entity name, routed to the approver the policy names, recorded against the vendor under the buyer's identity. The agent is the last mile over a domain that already works.
 
-One domain, owned, live in a quarter. Then the next. Bottom-up is slower to the first demo and faster to the first thing in production.
+Get one domain owned and live in a quarter, then move to the next. Bottom-up is slower to the first demo and faster to the first thing in production.
 
 So the decision is which domain goes first. Look at your vendor renewal calendar and find the domain with its biggest renewal coming up. Start there, because the renewal gives you a date, a budget line and a reason to make the vendor map to your definitions rather than the other way round.

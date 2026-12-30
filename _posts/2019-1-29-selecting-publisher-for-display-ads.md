@@ -8,7 +8,7 @@ description: "Finding the right publisher is crucial for the success of your mar
 comments: false
 ---
 
-Suppose you are planning a display campaign for a product and want to buy the ad space site-direct, from the publisher itself. Finding the right publisher is crucial to the campaign, because a site-direct buy is what gives you an advantage over competitors: better ad quality, better ad placements, and help from the publisher's team in achieving your campaign's goal. The question is how to tell a good publisher from a poor one before you commit. Advertisers look at three groups of metrics.
+Suppose you are planning a display campaign for a product and want to buy the ad space site-direct, from the publisher itself. The publisher you pick shapes the campaign, because a site-direct buy is what gives you an advantage over competitors: better ad quality, better ad placements, and help from the publisher's team in achieving your campaign's goal. The question is how to tell a good publisher from a poor one before you commit. Advertisers look at three groups of metrics.
 
 ## Who reads the site?
 
@@ -24,11 +24,11 @@ Engagement rate measures how much users interact with the publisher's website, a
 
 Engagement Rate (percentage) = 100 - Bounce Rate (percentage)
 
-A publisher with a high engagement rate offers a more likely conversion for your product ad.
+Your product ad is more likely to convert on a publisher with a high engagement rate.
 
 ## Can the site carry your ad?
 
-Finally, the ad metrics: the ad type and the dimensions of the ad space available on the publisher's website. For the campaign to be effective, check that the website supports different ad formats, text, image and responsive, and that it allows easy updating of ads.
+Finally, the ad metrics: the ad type and the dimensions of the ad space available on the publisher's website. For the campaign to be effective, check that the website supports different ad formats (text, image and responsive) and that it allows easy updating of ads.
 
 Score each candidate on all three groups before you buy. A publisher whose audience matches yours but whose site cannot run your ad format, or cannot update it once live, will not deliver the campaign however good the match looks.
 

@@ -23,7 +23,7 @@ Scale that to Notion's setup before 2022: 480 hourly connectors feeding Snowflak
 
 Notion's 2022 design treats the update as the common case. Debezium reads the operational database's change log and streams each change into Kafka as it happens. Apache Hudi consumes the stream and applies it on S3. Spark does the heavy transformation downstream.
 
-Follow the edit again. Debezium emits three change events for the block ID. Hudi keeps an index from record key to the file group that holds it, so locating the row is a lookup rather than a scan. In Hudi's merge-on-read mode, the change is appended to a small log file beside the base file, and compaction folds the logs into a new base file later, on its own schedule. The write path does what the warehouse did badly, and it does it per record rather than per file. Hudi was chosen because this is exactly what it is built for.
+Follow the edit again. Debezium emits three change events for the block ID. Hudi keeps an index from record key to the file group that holds it, so locating the row is a lookup rather than a scan. In Hudi's merge-on-read mode, the change is appended to a small log file beside the base file, and compaction folds the logs into a new base file later, on its own schedule. The write path handles per record what the warehouse handled badly per file, and Notion chose Hudi because it is built for exactly this.
 
 The results Notion reported follow from that match: over $1M saved in the first year, ingestion for small tables down from days to minutes and for large tables from days to hours.
 
@@ -31,6 +31,6 @@ Hold the workload fixed and look at where the two paths differ. Both store colum
 
 {% include diagram.html name="update-ratio" caption="Figure 1. Match the engine to the insert-to-update ratio of the real workload, not to the default." %}
 
-The lesson generalises beyond Notion. An order changes status five times before it ships. A CRM record is edited every time a rep makes a call. A ledger entry is corrected. Most enterprise systems of record are update-heavy, and most of the analytics stacks sitting beside them were chosen on the assumption that data arrives and stays put. The architecture that wins is the one that treats your common case as the common case.
+The same pattern shows up well beyond Notion. An order changes status five times before it ships. A CRM record is edited every time a rep makes a call. A ledger entry is corrected. Most enterprise systems of record are update-heavy, and most of the analytics stacks sitting beside them were chosen on the assumption that data arrives and stays put. The architecture that wins is the one that treats your common case as the common case.
 
 Before you choose or renew a platform, measure one thing. Point at your change stream for a day and count events that modify an existing key against events that create a new one. That number is your update ratio. If you do not know it, the default engine was chosen for you by whoever wrote the benchmark, and the benchmark almost certainly inserted.

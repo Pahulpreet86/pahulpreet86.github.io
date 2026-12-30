@@ -7,7 +7,7 @@ description: "Data mesh had the right diagnosis in 2019 and no forcing function.
 comments: false
 ---
 
-Data mesh had the right diagnosis and no forcing function. The idea was written down in 2019: domain ownership, data as a product, self-serve platform, federated governance. Most organisations nodded and kept the central lake. The reason is not that anyone disagreed. It is that the only consumer of a well-governed data product was a dashboard, and dashboards tolerate mess.
+Data mesh had the right diagnosis and no forcing function. The idea was written down in 2019: domain ownership, data as a product, self-serve platform, federated governance. Most organisations nodded and kept the central lake. Nobody disagreed; the only consumer of a well-governed data product was a dashboard, and dashboards tolerate mess.
 
 Follow one metric to see what "tolerate" means. Suppose Sales defines revenue as bookings: total contract value at signature, in the deal's currency. Finance defines revenue as recognised: the portion earned each month after delivery, in reporting currency. Both teams load their table into the lake, and both tables have a column called `revenue`. Nobody wrote down which is which, because everyone who looks at them already knows.
 
@@ -25,7 +25,7 @@ On one side of the join is a three-year contract counted in full in September. O
 
 {% include diagram.html name="mesh-forcing" caption="Figure 1. A dashboard reader resolves the ambiguity in their head. An agent cannot, so the domain contract stops being optional." %}
 
-This is the forcing function. For the dashboard, the contract was optional because the reader carried the definition. For the agent, the contract is the only place the definition can live. An agent that joins Sales revenue to Finance revenue without knowing they differ produces a confident wrong number at machine speed, and the difference between an agent you can ship and one you cannot is whether that knowledge was written down somewhere it could read.
+That is the forcing function. For the dashboard, the contract was optional because the reader carried the definition; for the agent, the contract is the only place the definition can live. An agent that joins Sales revenue to Finance revenue without knowing they differ produces a confident wrong number at machine speed, and the difference between an agent you can ship and one you cannot is whether that knowledge was written down somewhere it could read.
 
 ## What the contract has to say
 

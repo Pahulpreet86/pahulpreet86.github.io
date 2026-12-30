@@ -33,7 +33,7 @@ Speed. We shipped the fifth prototype while the old process would still be debat
 
 Handling uncertainty. Five prototypes are only useful if you know which to kill. Killing the explanation prototype required noticing that fluency was hiding errors, and that the trust cost of one wrong answer outweighed the convenience of many right ones. Nothing in the loop makes that call for you.
 
-Taste. Nobody asked for the button. It came from watching the trace and realising that showing the gap was half the job and closing it was the other half. A fast loop produces options; it does not manufacture the judgment that picks the one worth keeping.
+Taste. Nobody asked for the button. It came from watching the trace and realising that showing the gap was half the job and closing it was the other half. A fast loop produces options, but someone still has to judge which one is worth keeping.
 
 For engineers this is good news. The gap between "I have an idea" and "I can show you" has collapsed, and the people who can carry an idea from the customer conversation to a working thing in one sitting are the ones shaping the product.
 

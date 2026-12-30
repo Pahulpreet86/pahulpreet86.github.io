@@ -32,6 +32,6 @@ The firms that are adapting describe the work as a move from SEO to Generative E
 
 Replay the investor's question after Fund B's page has been through this list. The fee now sits in plain text, the performance table is on the page with its as-of date, and the ESG section carries figures instead of adjectives. The engine reads both pages the same way, and the comparison it produces cites both.
 
-The advantage compounds. Early adopters of GEO are becoming the sources engines cite whenever an investor asks about fund comparisons, performance, risk or ESG metrics. Being that source raises your visibility inside AI-generated recommendations, and it is a hard position to displace once generative engines become the main gateway for investor research.
+The advantage compounds: early adopters of GEO are becoming the sources engines cite whenever an investor asks about fund comparisons, performance, risk or ESG metrics. Being that source raises your visibility inside AI-generated recommendations, and it is a hard position to displace once generative engines become the main gateway for investor research.
 
 The check you can run today takes a few minutes. Ask ChatGPT or Gemini to compare one of your funds with a competitor's, and look at which pages it cites and which numbers it gets wrong or leaves out. Then open your own fund page and find where each missing number lives. If it is behind a tab, inside a PDF or absent from the page, you have found the first thing to move.

@@ -7,7 +7,7 @@ description: "Notes on Zomato's move of its billing platform from TiDB to Dynamo
 comments: false
 ---
 
-Zomato's engineering team wrote up their billing migration in "Unlocking performance, scalability, and cost-efficiency of Zomato's Billing Platform by switching from TiDB to DynamoDB". The results are the kind you re-read: response time down about 90%, throughput up four times, monthly cost halved. The part worth working through is the data model, because that is where the gains come from. Let me follow one merchant's payout record through both designs.
+Zomato's engineering team wrote up their billing migration in "Unlocking performance, scalability, and cost-efficiency of Zomato's Billing Platform by switching from TiDB to DynamoDB". The results are the kind you re-read: response time down about 90%, throughput up four times, monthly cost halved. The gains come from the data model, so that is what I want to work through. Let me follow one merchant's payout record through both designs.
 
 ## What the relational model does with one payout
 
@@ -23,7 +23,7 @@ DynamoDB has no planner that will join for you, so the model has to pre-arrange 
 
 For M1 the partition key is composite: merchant ID, payout cycle and business vertical together. M1's week-42 delivery payout and M1's week-42 dining payout land in different partitions, and so does every other merchant's every cycle. Because the key varies across merchants, cycles and verticals rather than merchants alone, reads and writes distribute evenly instead of piling onto the largest merchants.
 
-Two questions are still unanswered by that key. First, the table is keyed from the merchant's side, so a question from the other side of a many-to-many relationship has no cheap path. Zomato added an inverted index, a secondary index whose key reverses the table's, so the other side of the relationship becomes a direct lookup. Second, a global secondary index can develop its own hot partition when many items share one index key. Their GSI key takes the form `<index-key>_<division-number>`, with the division number coming from business logic, so writes under one index key spread across several partitions. A reader who wants everything under that index key then queries each division and merges; that fan-out is small and fixed at design time, unlike the one a planner produces at query time.
+That key still leaves two questions unanswered. First, the table is keyed from the merchant's side, so a question from the other side of a many-to-many relationship has no cheap path. Zomato added an inverted index, a secondary index whose key reverses the table's, so the other side of the relationship becomes a direct lookup. Second, a global secondary index can develop its own hot partition when many items share one index key. Their GSI key takes the form `<index-key>_<division-number>`, with the division number coming from business logic, so writes under one index key spread across several partitions. A reader who wants everything under that index key then queries each division and merges; that fan-out is small and fixed at design time, unlike the one a planner produces at query time.
 
 ## What changed for the same request
 

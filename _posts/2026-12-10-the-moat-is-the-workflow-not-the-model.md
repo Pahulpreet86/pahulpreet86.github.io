@@ -15,7 +15,7 @@ Suppose a retailer signs a two-year contract for a customer-support agent. The a
 
 Follow the first ticket. A customer writes "my order hasn't arrived". To resolve it the agent needs to know that "order" in a customer message means the e-commerce order number, not the warehouse shipment ID that the logistics system calls an order. It needs to know that a refund above a threshold Finance set must go to a human. It needs to know that returns from marketplace sellers follow a different policy, and that a missing parcel escalates to the team that owns the carrier relationship, not to general support.
 
-None of that was in the model. The vendor learnt it during integration, from the retailer's support leads, in workshops and in the comments on failed test tickets. Then it was encoded somewhere so the agent could act on it. Where it was encoded is the whole question, because two versions of this retailer exist and they look identical for the length of the contract.
+None of that was in the model. The vendor learnt it during integration, from the retailer's support leads, in workshops and in the comments on failed test tickets. Then it was encoded somewhere so the agent could act on it. Where that happened matters, because two versions of this retailer exist and they look identical for the length of the contract.
 
 ## What the buyer owns when the contract ends
 
@@ -25,6 +25,6 @@ In the second version, the retailer owns the definitions. "Order", "resolved" an
 
 Replay the renewal. The retailer can measure "resolved" by its own definition, so the per-ticket price can be checked against its own numbers. It can put a second vendor on the same definitions and compare. It can build, because the hard part, the written-down knowledge of how support actually works, is already its own. The vendor still has to earn the renewal.
 
-For enterprise teams this flips the build-versus-buy question. You do not need to own the model, and you probably should not try. You need to own the workflow, the definitions it runs on and the state it writes back, because those are the parts no vendor can take with them when the contract ends. Own the meaning, rent the compute.
+For enterprise teams this flips the build-versus-buy question. You do not need to own the model, and you probably should not try. You need to own the workflow, the definitions it runs on and the state it writes back, because those are the parts no vendor can take with them when the contract ends.
 
 The check takes one meeting. Open the contract for any AI tool you have bought and find three things: where "resolved", or whatever the outcome metric is, is defined; where the escalation and approval rules live; and where the result of each interaction is written. If all three answers are "inside the vendor's platform", the moat exists, but it is the vendor's, and the thing it is protecting is your knowledge of your own business.

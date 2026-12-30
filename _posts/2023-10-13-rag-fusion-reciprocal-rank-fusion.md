@@ -37,7 +37,7 @@ RRF gives each document a score that sums, over every list it appears in, 1 divi
 
 d4 ties with d1 at about 0.0323 and d5 trails at about 0.0159. So the fused order starts d2, then d1 and d4, then d3, then d5.
 
-Look at why d2 wins without ever being first. With k = 60 the difference between rank 1 and rank 3 is 1/61 versus 1/63, roughly 0.0005. The difference between appearing in a list and not appearing is a whole term, roughly 0.016. The large k flattens the gap between ranks within a list, so RRF rewards a document that several phrasings agree on far more than one that a single phrasing happens to put on top. d3 was the best match for the "drying" variant alone; d2 was a good match for all three ways of asking, which is the stronger signal about what the user meant.
+d2 wins without ever being first. With k = 60 the difference between rank 1 and rank 3 is 1/61 versus 1/63, roughly 0.0005. The difference between appearing in a list and not appearing is a whole term, roughly 0.016. The large k flattens the gap between ranks within a list, so RRF rewards a document that several phrasings agree on far more than one that a single phrasing happens to put on top. d3 was the best match for the "drying" variant alone; d2 was a good match for all three ways of asking, which is the stronger signal about what the user meant.
 
 Had we run plain RAG with the original question, list 1 is the closest stand-in, and d1 would have gone to the model first. RAG-Fusion hands over d2 instead, with d1 and d4 close behind, so the model's context now covers refrigeration, drying and revival rather than one of them.
 

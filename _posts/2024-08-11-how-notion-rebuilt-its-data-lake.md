@@ -7,7 +7,7 @@ description: "Notes on Notion's engineering post about moving from sharded Postg
 comments: false
 ---
 
-These are my notes on Notion's engineering post, [Building and scaling Notion's data lake](https://www.notion.com/blog/building-and-scaling-notions-data-lake). It describes three generations of their analytics pipeline. I want to follow a single block through each one, because the block is where the reasoning becomes concrete.
+These are my notes on Notion's engineering post, [Building and scaling Notion's data lake](https://www.notion.com/blog/building-and-scaling-notions-data-lake). It describes three generations of their analytics pipeline. I want to follow a single block through each one to make the reasoning concrete.
 
 Everything in Notion is a block: a paragraph, an image, a table row, a page. Every block shares the same structure, schema and metadata, so a page is a tree of block rows. Suppose a user renames a heading three times in one hour: "Q3 plan" becomes "Q3 planning", then "Q3 plan (draft)", then back to "Q3 plan". In Postgres that is one row updated three times. No new row appears; the block ID stays fixed and the content column changes. Hold on to that, because each architecture has to cope with it.
 
@@ -31,4 +31,4 @@ Replay the three heading edits. Debezium emits three change events into Kafka as
 
 The results Notion reports follow from that. Moving large datasets from Postgres to the lake saved over a million dollars in 2022, and proportionally more in 2023 and 2024. Ingestion time for smaller tables dropped from days to minutes, and for larger tables from days to hours. Resyncs completed within a day without downtime on the live databases. Storage efficiency, compute efficiency and data freshness all improved, and that fresher data is what enabled the Notion AI features shipped in 2023 and 2024.
 
-The decision this leaves you with is a measurement. Before you wire a warehouse to your operational database through per-shard connectors, look at your own change stream and count how many events are updates to existing rows versus inserts of new ones. If the ratio looks anything like Notion's 90%, the merge work will dominate your ingestion cost, and a storage layer designed for upserts belongs in the comparison from the start.
+Before you wire a warehouse to your operational database through per-shard connectors, measure your own change stream: count how many events are updates to existing rows versus inserts of new ones. If the ratio looks anything like Notion's 90%, the merge work will dominate your ingestion cost, and a storage layer designed for upserts belongs in the comparison from the start.

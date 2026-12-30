@@ -50,7 +50,7 @@ Topic modelling extracts topics from a collection of documents. A topic is funda
 	**Drawback**:
 	Coherence cannot distinguish between high-frequency words and informative words. A word present in nearly every document co-occurs with everything, so it scores well without saying anything about the topic.
 
-Perplexity tells you which model predicts unseen text better; coherence tells you whose topics read as related words. When they disagree, check a few topics' top words by hand before trusting either number.
+Perplexity tells you which model predicts unseen text better; coherence tells you which model's topics read as related words. When they disagree, check a few topics' top words by hand before trusting either number.
 
 ### References
 

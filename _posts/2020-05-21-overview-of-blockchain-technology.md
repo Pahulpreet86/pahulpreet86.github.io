@@ -41,7 +41,7 @@ Transaction A does not appear in the header directly. It reaches the header only
 
 ## The block hash
 
-The block hash is the main identifier used to identify a block in the blockchain. We compute it by running the SHA256 cryptographic hash algorithm over the block header; the 32-byte result is the block hash. Because the header contains the Merkle root, and the Merkle root depends on transaction A, changing A changes the block hash.
+The block hash is the main identifier for a block in the blockchain. We compute it by running the SHA256 cryptographic hash algorithm over the block header; the 32-byte result is the block hash. Because the header contains the Merkle root, and the Merkle root depends on transaction A, changing A changes the block hash.
 
 The hash is neither stored on the node's storage nor included in the block's data structure. Instead, the block's metadata stores a database table containing block hash values for faster retrieval and indexing. Each node of the network computes the hash itself as it receives the block.
 

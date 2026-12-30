@@ -25,7 +25,7 @@ Compare a second request from the same account: export any dashboard to CSV. Als
 
 ## Where does the cost actually land?
 
-The cost of the trial segment is not the build. It is every future query, agent and report that now has one more thing to get wrong. A new analyst writes a query that forgets to exclude trials and reports an inflated active count. The assistant is asked "how many customers do we have" and has to decide, silently, whether trials count. A finance report built next year on a column that was added in a hurry inherits a definition nobody owns. Each of these is a small error, and the semantic layer existed so we would not have these small errors.
+The cost of the trial segment is not the build. It is every future query, agent and report that now has one more thing to get wrong. A new analyst writes a query that forgets to exclude trials and reports an inflated active count. The assistant is asked "how many customers do we have" and has to decide, silently, whether trials count. A finance report built next year on a column that was added in a hurry inherits a definition nobody owns. Each of these is a small error, the kind the semantic layer existed to prevent.
 
 So the choice is not yes or no to trials. It is yes with an owner, a written definition, a version history and a decision on the convert-mid-period case, or no until someone is willing to own that. Said that way, the account's sales team may prefer a saved filter on an existing field, which gives them most of what they wanted and gives us nothing new to keep consistent.
 

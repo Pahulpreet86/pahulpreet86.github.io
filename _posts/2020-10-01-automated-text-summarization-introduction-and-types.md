@@ -22,9 +22,7 @@ Approaches to the problem fall into two broad groups.
 
 2. **Knowledge-rich** approaches rely significantly on a knowledge base, rules and laws that must be obtained and preserved, and that are specific to a particular language and domain.
 
-To evaluate a summarizer, we calculate a set of metrics called **ROUGE**.
-
-**ROUGE (Recall Oriented Understudy of Gisting Evaluation)** is a score based on the similarity in the sequences of words between a human-written summary and the machine-generated summary. For our article, a person writes two sentences and we compare word sequences with the machine's two.
+To evaluate a summarizer, we calculate a set of metrics called **ROUGE (Recall Oriented Understudy of Gisting Evaluation)**, a score based on the similarity in the sequences of words between a human-written summary and the machine-generated summary. For our article, a person writes two sentences and we compare word sequences with the machine's two.
 
 ## Types of Automated Text Summarization
 

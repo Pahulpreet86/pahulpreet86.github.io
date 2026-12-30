@@ -48,7 +48,7 @@ Suppose we hand each pre-trained model the same sentence: "Apple opened a store 
 - **Stanford NER**
     - Stanford NER is also known as CRFClassifier.
 	- **Algorithm**: A CRF is a conditional sequence model which represents the probability of a hidden state sequence given some observations. For our sentence the observations are the tokens and the hidden states are the entity tags, so the label for "London" depends on the labels chosen for the words around it, not just on the word itself.
-	- This is especially useful in modeling time-series data where the temporal dependency can manifest itself in various different forms.
+	- This is especially useful in modeling time-series data where the temporal dependency can take various forms.
 	- Three models ship with different tag sets. With the 3-class model, 2019 gets no label because there is no Date class; the 7-class model adds Date, Time, Money and Percent.
 
 <style type="text/css">
@@ -165,7 +165,7 @@ Suppose we hand each pre-trained model the same sentence: "Apple opened a store 
     - Flair is an openly available framework for a range of NLP tasks across different languages.
 	- **Algorithm**: A sentence is input as a character sequence into a pre-trained bidirectional character language model. From this LM, we retrieve for each word a contextual embedding by extracting the first and last character cell states. So the embedding for "Apple" in our sentence is computed from the characters around it, and would differ in a sentence about fruit.
 	- This word embedding is then passed into a vanilla BiLSTM-CRF sequence labeler.
-	- Two models, two tag sets: `ner` uses the CoNLL 2003 four classes (no Date), `ner-ontonotes` uses the OntoNotes eighteen.
+	- The two models use different tag sets: `ner` uses the CoNLL 2003 four classes (no Date), `ner-ontonotes` uses the OntoNotes eighteen.
 
 <style type="text/css">
 .tg  {border-collapse:collapse;border-spacing:0;}

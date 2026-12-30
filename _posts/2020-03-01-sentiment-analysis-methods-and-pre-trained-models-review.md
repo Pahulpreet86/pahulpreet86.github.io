@@ -42,7 +42,7 @@ The following libraries calculate a sentiment score this way:
 	Output:
 	Sentiment(polarity=0.39, subjectivity=1.0)
 
-The decisive line is `blob.sentiment`, which returns the averaged polarity and subjectivity. For our review that is a polarity of 0.39, moderately positive, and a subjectivity of 1.0, fully subjective.
+`blob.sentiment` returns the averaged polarity and subjectivity. For our review that is a polarity of 0.39, moderately positive, and a subjectivity of 1.0, fully subjective.
 
 ### 2.   VADER (Valence Aware Dictionary and sEntiment Reasoner)
 
@@ -68,7 +68,7 @@ The decisive line is `blob.sentiment`, which returns the averaged polarity and s
 	Output:
 	{'neg': 0.123, 'neu': 0.773, 'pos': 0.104, 'compound': -0.2439}
 
-Read `polarity_scores` against the TextBlob result. VADER treats 77.3% of the text as neutral, 12.3% as negative and 10.4% as positive, and the compound score comes out at -0.2439. The same review that TextBlob scored at +0.39 is now on the other side of zero: a different lexicon and different rules, and the sign flips.
+Read `polarity_scores` against the TextBlob result. VADER treats 77.3% of the text as neutral, 12.3% as negative and 10.4% as positive, and the compound score comes out at -0.2439. With a different lexicon and different rules, the same review that TextBlob scored at +0.39 lands on the other side of zero.
 
 ## Machine Learning Based Sentiment Analysis
 
@@ -97,7 +97,7 @@ The following libraries use a pre-trained ML model to predict a sentiment score:
 	Output:
 	[POSITIVE (0.9994151592254639)]
 
-The decisive call is `flair_sentiment.predict(sentence)`, which attaches a label to the sentence object; `sentence.labels` reads it back. The output is a single class, POSITIVE, with a confidence of 0.9994, rather than a polarity on a continuous scale.
+`flair_sentiment.predict(sentence)` attaches a label to the sentence object, and `sentence.labels` reads it back. The output is a single class, POSITIVE, with a confidence of 0.9994, rather than a polarity on a continuous scale.
 
 So one review, three answers: TextBlob says +0.39, VADER says -0.2439, Flair says POSITIVE. Before you pick a library, decide what you need from the output. TextBlob gives a continuous polarity plus subjectivity. VADER is attuned to short social-media text and reports how much of it is neutral. Flair gives a binary label with a confidence, trained on movie reviews. Whichever you choose, run a handful of your own sentences through it first and check that the sign matches your reading.
 

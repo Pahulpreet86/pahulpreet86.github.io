@@ -25,7 +25,7 @@ The new platform stores configuration in CockroachDB as the single source of tru
 
 {% include diagram.html name="doordash-config" caption="Figure 1. From one-line edits in megabyte files to versioned, validated, auto-reverting configuration rows." %}
 
-Two consequences follow. Engineers set up experiment configurations in the same JSON, so a trial of the wider window on a subset of stores does not need its own code path. Temporary configurations auto-revert, so if the wider window is meant for one weekend, nobody has to remember to open the second PR that undoes it. Businesses can also set preferences for specific time windows directly.
+Engineers set up experiment configurations in the same JSON, so a trial of the wider window on a subset of stores does not need its own code path. Temporary configurations auto-revert, so if the wider window is meant for one weekend, nobody has to remember to open the second PR that undoes it. Businesses can also set preferences for specific time windows directly.
 
 The read side had to hold up too, because the assignment path now consults the platform instead of a file baked into a deploy. DoorDash reports 500 requests per second with p99 latency under 10 ms for non-batch calls and 40 ms for batch calls. The architecture also removed unnecessary assignment components, which is what you would expect once DACs stop being a copy of configuration that drifts from its source.
 

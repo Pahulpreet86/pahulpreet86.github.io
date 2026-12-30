@@ -10,7 +10,7 @@ redirect_from:
   - /email-marketing-automation-using-google-scripts/
 ---
 
-**Chatbots** are conversational tools that automate repetitive conversation tasks. They use messaging apps to mimic natural language dialogue with a person.
+Chatbots are conversational tools that automate repetitive conversation tasks. They use messaging apps to mimic natural language dialogue with a person.
 
 Several tools let you build a chatbot and deploy it on a website with little effort. Which platform is best depends on how you intend to use the bot and which features it needs.
 
@@ -23,7 +23,7 @@ Like any software project, a chatbot goes through a series of standard steps tha
 First we define what we want the bot to do. Common objectives are to create leads, drive sales, improve online brand presence, fill out surveys, and direct users to the brand's website. Our furniture bot has one objective: create leads.
 
 **2. Understand the target user and brand personality**  
-Given that objective and the brand we are building for, we study the psychology of the target user. This step is crucial because the customer's experience with the bot has to stay in line with the brand's communication style. If the brand speaks in a calm, understated voice, a bot full of exclamation marks breaks that experience.
+Given that objective and the brand we are building for, we study the psychology of the target user. This step matters because the customer's experience with the bot has to stay in line with the brand's communication style. If the brand speaks in a calm, understated voice, a bot full of exclamation marks breaks that experience.
 
 **3. Design the bot storyboard and dialogues architecture**  
 Once we understand the user and the brand tone, we design the user storyboard and the dialogues architecture, which describe how the user interacts with the bot and how the bot responds. For our lead bot: the user asks about a sofa, the bot asks about room size and budget, then offers to have a consultant call back, and that callback request is the lead.
@@ -35,6 +35,6 @@ Based on the bot's objective, the dialogues architecture design, and the platfor
 After the bot is developed, we test it against every storyboard, dialogue structure and test case so the bot stays consistent throughout the user's interactions. Does the budget question still appear if the user names a product before saying hello? Then we deploy and integrate the bot with the brand website, social media handles and mobile applications.
 
 **6. Collect Data and Revisions**  
-After deployment we continuously collect and analyse user interaction data to drive improvements in the bot's flow, interaction dialogue structures and additional features. If the data shows most users leave at the budget question, that question is the next revision.
+After deployment we continuously collect and analyse user interaction data to improve the bot's flow and dialogue structures and to add features. If the data shows most users leave at the budget question, that question is the next revision.
 
 The step you can check right away is the first: if you cannot state the bot's objective in one line, the storyboard, the platform choice and the data you collect will all be harder to judge.

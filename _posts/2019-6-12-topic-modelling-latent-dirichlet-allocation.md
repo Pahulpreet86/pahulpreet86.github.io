@@ -36,7 +36,7 @@ The vocabulary fed to the model can be pruned so that topics are modelled over s
 
 ## Judging the result
 
-The problem is that there is no ground truth. The model runs unsupervised, so there is no cross-validation. Instead we use relative metrics to compare models.
+There is no ground truth. The model runs unsupervised, so there is no cross-validation, and we use relative metrics to compare models instead.
 
 Perplexity holds out a subset of documents and checks their likelihood under the resulting model, per word: (exp(-1. * log-likelihood per word)). The lower the perplexity, the better the model.
 
