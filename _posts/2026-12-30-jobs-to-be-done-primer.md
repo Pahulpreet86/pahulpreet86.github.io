@@ -7,15 +7,14 @@ description: "What Jobs to Be Done is, how it is set up (the job, the eight-step
 comments: false
 ---
 
-> People hire products to get jobs done. Make the job, not the customer or the product, the unit of analysis.
+> **In short:** People hire products to get jobs done, so make the job, not the customer or the product, the unit of analysis. Gartner's buying jobs, the Value Proposition Canvas, 5 Rings, Dunford's positioning and Kano each answer a narrower question and plug into it.
 
-## In brief
+1. People “hire” a product to do a job in a particular circumstance and fire it when it falls short.<sup>[1](#ref1)</sup> Circumstances predict buying better than demographics or product categories, which change little while behavior changes often.<sup>[2](#ref2)</sup>
+2. The framework has three layers: the job itself; how it gets done, as an eight-step map with measurable outcomes;<sup>[4](#ref4),[10](#ref10)</sup> and why people switch, as competing alternatives and four forces.<sup>[6](#ref6),[7](#ref7)</sup>
+3. You find the job by studying real switching stories, not stated wishes.<sup>[2](#ref2),[8](#ref8)</sup> Write the job without naming a product, map its steps, then measure which outcomes matter most and are least satisfied.<sup>[5](#ref5),[10](#ref10)</sup>
+4. Five related frameworks each answer a different question about the same buyer, so pick one by the decision in front of you.
 
-1. **What it is.** People “hire” a product to do a job in a particular circumstance and fire it when it falls short.<sup>[1](#ref1)</sup> Circumstances predict buying better than demographics or product categories, which change little while behavior changes often.<sup>[2](#ref2)</sup>
-2. **How it is set up.** Three layers: the job itself; how it gets done, as an eight-step map with measurable outcomes;<sup>[4](#ref4),[10](#ref10)</sup> and why people switch, as competing alternatives and four forces.<sup>[6](#ref6),[7](#ref7)</sup>
-3. **How to find it.** Study real switching stories, not stated wishes.<sup>[2](#ref2),[8](#ref8)</sup> Write the job without naming a product, map its steps, then measure which outcomes matter most and are least satisfied.<sup>[5](#ref5),[10](#ref10)</sup>
-
-## Part 1 · Jobs to Be Done
+## Part 1 · Jobs to Be Done makes the job the unit of analysis
 
 ### The framework has three layers: the job, how it gets done, and why people switch
 
@@ -86,7 +85,7 @@ A switch happens only when **push + pull > habit + anxiety**.<sup>[6](#ref6),[7]
 
 For a worked B2B example of why the job you write down matters, see [Buyer vs User: The JTBD Mistake]({% post_url 2026-12-13-buyer-vs-user-the-jtbd-mistake %}).
 
-## Part 2 · Related frameworks
+## Part 2 · Five related frameworks each answer a narrower question
 
 Five frameworks work alongside JTBD. Pick one by the decision in front of you.
 
@@ -124,7 +123,7 @@ Five frameworks work alongside JTBD. Pick one by the decision in front of you.
 
 {% include diagram.html name="jtbd-buying-jobs" caption="Figure 4. Gartner's six buying jobs. The median buying group has six to 10 people, each holding four or five pieces of information they found themselves." %}
 
-Not a sequence: 90% of buyers loop back to at least one job, and the median buying group has six to 10 people, each holding four or five pieces of information they found themselves.<sup>[13](#ref13)</sup>
+The jobs are not a sequence: 90% of buyers loop back to at least one job, and the median buying group has six to 10 people, each holding four or five pieces of information they found themselves.<sup>[13](#ref13)</sup>
 
 **How to set it up**
 

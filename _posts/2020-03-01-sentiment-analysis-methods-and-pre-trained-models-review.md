@@ -8,14 +8,21 @@ description: "Sentiment Analysisis the process of identifying and categorizing o
 comments: false
 ---
 
-## Sentiment Analysis
+> **In short:** The same movie review gets three different answers from TextBlob, VADER and Flair, so choose a library by the kind of output you need and test it on your own sentences first.
+
+- Rules-based libraries score text against a word lexicon, and TextBlob and VADER disagree even on the sign for the same review.
+- Flair's pre-trained model returns a binary label with a confidence rather than a polarity on a continuous scale.
+- Each library's output suits a different need, so check the sign against your own reading before relying on it.
+
+## Sentiment analysis classifies a writer's attitude
+
 Sentiment analysis is the process of identifying and categorizing the opinions expressed in a piece of text, to determine whether the writer's attitude towards a specific subject, product, etc. is positive, negative or neutral.
 
 We will hold one piece of text fixed, a short review of *Avengers: Infinity War*, and run it through three libraries to see what each one measures.
 
 {% include diagram.html name="sentiment-tools" caption="Figure 1. One review scored by three tools produces three differently scaled outputs." %}
 
-## Rules - Based Sentiment Analysis
+## Rules-based libraries score words against a lexicon
 
 A rules-based system applies a series of guidelines to decide the sentiment expressed towards a particular entity (a noun or pronoun), based on its nearness to known positive and negative words (adjectives and adverbs).
 
@@ -70,7 +77,7 @@ The following libraries calculate a sentiment score this way:
 
 Read `polarity_scores` against the TextBlob result. VADER treats 77.3% of the text as neutral, 12.3% as negative and 10.4% as positive, and the compound score comes out at -0.2439. With a different lexicon and different rules, the same review that TextBlob scored at +0.39 lands on the other side of zero.
 
-## Machine Learning Based Sentiment Analysis
+## Machine-learning models learn sentiment from labelled examples
 
 The primary role of machine learning in sentiment analysis is to improve and automate the low-level text analytics functions that sentiment analysis relies on. Instead of a hand-built lexicon, a model learns from labelled examples.
 
@@ -99,7 +106,15 @@ The following libraries use a pre-trained ML model to predict a sentiment score:
 
 `flair_sentiment.predict(sentence)` attaches a label to the sentence object, and `sentence.labels` reads it back. The output is a single class, POSITIVE, with a confidence of 0.9994, rather than a polarity on a continuous scale.
 
-So one review, three answers: TextBlob says +0.39, VADER says -0.2439, Flair says POSITIVE. Before you pick a library, decide what you need from the output. TextBlob gives a continuous polarity plus subjectivity. VADER is attuned to short social-media text and reports how much of it is neutral. Flair gives a binary label with a confidence, trained on movie reviews. Whichever you choose, run a handful of your own sentences through it first and check that the sign matches your reading.
+## Choose a library by the output you need
+
+One review, three answers: TextBlob says +0.39, VADER says -0.2439, Flair says POSITIVE. Before you pick a library, decide what you need from the output:
+
+- **TextBlob** gives a continuous polarity plus subjectivity.
+- **VADER** is attuned to short social-media text and reports how much of it is neutral.
+- **Flair** gives a binary label with a confidence, trained on movie reviews.
+
+Whichever you choose, run a handful of your own sentences through it first and check that the sign matches your reading.
 
 ### References
 

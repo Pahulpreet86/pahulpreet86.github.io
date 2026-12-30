@@ -10,11 +10,20 @@ redirect_from:
   - /named-entity-recognition/
 ---
 
+> **In short:** Pick an NER model by its tag set first. If you need dates, money and similar types, use an OntoNotes-trained model, NLTK or Stanford's 7-class model; if Person, Location and Organization are enough, the CoNLL-trained models, ANNIE and Polyglot all work.
 
-### **Name Entity Recognition**
+- Each model can only label the entity types its training data defined, so the same sentence gets different tags from different models.
+- The models also differ in algorithm, from rules and CRFs to CNNs, BiLSTM-CRFs and BERT, and in training data, from hand-annotated news corpora to Wikipedia links.
+- The reported F1 scores come from two different test sets, so only scores on the same dataset are comparable.
+- The choice comes down to the entity types you need, followed by a test on your own sentences.
+
+## Each model can only label the types it was trained on
+
 NER is the extraction of named entities and their classification into predefined categories such as location, organization, name of a person, etc. A named entity is any real-world object denoted with a proper name. These are the parts of a document that carry the most information and explain its context.
 
 Suppose we hand each pre-trained model the same sentence: "Apple opened a store in London in 2019." Every model below will try to tag Apple and London, but whether "2019" gets a label at all depends on the tag set the model was trained on, so for each one we look at the training data, the algorithm, and the entities it knows about.
+
+## The models differ in algorithm and training data
 
 - **NLTK**
     - **Algorithm**: The text is tokenized > the tokens are passed through a Part Of Speech (POS) tagger > a parser chunks the tokens based on their POS tags to find named entities. So for our sentence, Apple and London are first tagged as proper nouns, and the chunker then decides which proper-noun chunks are entities and of which type. The tag set includes Date, so 2019 can be labelled.
@@ -302,7 +311,7 @@ Suppose we hand each pre-trained model the same sentence: "Apple opened a store 
   </tr>
 </table>
 <br />
-### **Overview: NER Model Performance**
+## Compare F1 scores only within the same test set
 
 The scores below are reported on two different test sets, CoNLL-2003 and OntoNotes 5, so compare a model only with others evaluated on the same dataset. A model scored on OntoNotes is being asked to get eighteen types right, including Date for our "2019"; a model scored on CoNLL-2003 is asked about four.
 
@@ -412,9 +421,17 @@ The scores below are reported on two different test sets, CoNLL-2003 and OntoNot
   </tr>
 </table>
 <br />
-So before you pick a model, decide whether you need 2019 (and Money, Percent, Product and the rest) labelled at all. If you do, the OntoNotes-trained models from spaCy, Flair, Deep Pavlov and AllenNLP, or NLTK and Stanford's 7-class model, are the candidates. If Person, Location and Organization are enough, the CoNLL-trained models, the rules-based ANNIE and Polyglot are all in play, and the last two were built without a hand-annotated corpus. Then run your own sentences through the shortlist and check the tags by hand.
 
-### References
+## Choose by tag set, then test on your own sentences
+
+Before you pick a model, decide whether you need 2019 (and Money, Percent, Product and the rest) labelled at all.
+
+- If you do, the candidates are the OntoNotes-trained models from spaCy, Flair, Deep Pavlov and AllenNLP, or NLTK and Stanford's 7-class model.
+- If Person, Location and Organization are enough, the CoNLL-trained models, the rules-based ANNIE and Polyglot are all in play. The last two were built without a hand-annotated corpus.
+
+Then run your own sentences through the shortlist and check the tags by hand.
+
+## References
 
 - **NLTK**
     - [https://www.nltk.org/book/ch07.html](https://www.nltk.org/book/ch07.html)
@@ -459,7 +476,7 @@ So before you pick a model, decide whether you need 2019 (and Money, Percent, Pr
 - [https://medium.com/@b.terryjack/nlp-pretrained-named-entity-recognition-7caa5cd28d7b](https://medium.com/@b.terryjack/nlp-pretrained-named-entity-recognition-7caa5cd28d7b)
 - [https://towardsdatascience.com/named-entity-recognition-ner-meeting-industrys-requirement-by-applying-state-of-the-art-deep-698d2b3b4ede](https://towardsdatascience.com/named-entity-recognition-ner-meeting-industrys-requirement-by-applying-state-of-the-art-deep-698d2b3b4ede)
 
-### Dataset
+## Dataset
 - **NLTK**
     - ACE 2004**:** [https://catalog.ldc.upenn.edu/LDC2005T09](https://catalog.ldc.upenn.edu/LDC2005T09)
     

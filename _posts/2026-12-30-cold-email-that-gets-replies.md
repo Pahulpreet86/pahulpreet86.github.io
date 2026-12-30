@@ -11,13 +11,19 @@ comments: false
 
 > **The answer.** Send fewer, sharper emails. Each one names a real trigger, states one problem as a neutral question, shows specific proof, and offers something useful instead of asking for a meeting. Keep it under 90 words in plain text, and run it as a 4–5 touch sequence with calls and LinkedIn.
 
-## 1. Why a framework is needed
+- Most cold email fails, and the benchmarks point to relevance rather than volume as the cause.
+- Trigger → Problem → Proof → Offer (TPPO) gives every email that relevance, and the reply data backs each part.
+- A seven-step playbook, a hook for each trigger and a short set of writing rules turn the framework into sendable emails.
+- Deliverability and compliance have to be in place before the first send.
+- Testing one variable at a time tells you which angles to keep.
+
+## 1. Most cold email fails because it isn't relevant
 
 - **Situation: results are poor.** The median sender gets one reply per 135 contacts (0.74%; Smartlead, 850M+ emails, H1 2026).[[1]](#ref1)
 - **Complication: the gap is structural.** The top 10% get about 3.5 times the median, every month. 73% of B2B buyers avoid suppliers who send irrelevant outreach (Gartner).
 - **Resolution: relevance beats volume.** Sequences to 21–50 people averaged 6.2% replies; those over 500, 2.4% (Hunter, 31M emails).[[3]](#ref3)
 
-## 2. The framework: Trigger → Problem → Proof → Offer (TPPO)
+## 2. Build every email from Trigger → Problem → Proof → Offer (TPPO)
 
 {% include diagram.html name="cold-email-tppo" caption="Figure 1. One email, four parts. The offer replaces the meeting ask." %}
 
@@ -28,9 +34,13 @@ comments: false
 | **Proof** | Verifiable: a data source, how it works, a peer pattern. No superlatives. No logos? Show your work. | “We match CRM stages to email and calendar activity and flag stalled deals, with the evidence.” |
 | **Offer** | Give before you ask: a data cut, teardown or checklist. Then an interest question. A meeting ask comes last. | “Happy to run it on one region and send you the list, free. Want it?” |
 
-**Why TPPO over the alternatives.** PAS and AIDA read as hype; BAB promises outcomes you can’t yet prove; QVC wastes the one email most people read. TPPO keeps what the data supports (Jason Bay’s Reply Method, Josh Braun’s 4T).
+TPPO keeps what the data supports (Jason Bay’s Reply Method, Josh Braun’s 4T). The common alternatives each fall short:
 
-## 3. What the data says moves replies
+- PAS and AIDA read as hype.
+- BAB promises outcomes you can’t yet prove.
+- QVC wastes the one email most people read.
+
+## 3. Short, problem-first emails with an offer get more replies
 
 | Lever | Effect on replies | Source |
 |---|---|---|
@@ -44,13 +54,19 @@ comments: false
 
 *Correlations from vendor data, not experiments. Read them as direction: short, problem-first, offer-based.*
 
-## 4. The playbook: seven steps from signal to measurement
+## 4. Seven steps take you from signal to measurement
 
 {% include diagram.html name="cold-email-playbook" caption="Figure 2. Prepare, write, then send and learn. What buyers say in replies feeds the next round of hooks." %}
 
-**Rules of thumb.** No trigger, no one-to-one email. Tier 1 (live trigger): 3–5 contacts by email, phone and LinkedIn; Tier 2: segment email to 2–3. No calendar link in touch one. A new angle in every follow-up. Ignore open rates.
+Rules of thumb:
 
-## 5. Hook library by trigger
+- No trigger, no one-to-one email.
+- Tier 1 (live trigger): 3–5 contacts by email, phone and LinkedIn. Tier 2: segment email to 2–3.
+- No calendar link in touch one.
+- A new angle in every follow-up.
+- Ignore open rates.
+
+## 5. Each trigger has a ready-made hook
 
 | Trigger | Example hook (fill the brackets from a verified source) |
 |---|---|
@@ -61,7 +77,7 @@ comments: false
 | **New initiative** | “AI pilots usually stall on governance: can compliance see why it recommended this?” |
 | **Industry data** | “[Source] found [statistic]. Curious where [Company] sits on that.” |
 
-## 6. Writing rules
+## 6. Write about them, in their words, and back up every claim
 
 | Do | Don’t |
 |---|---|
@@ -70,15 +86,21 @@ comments: false
 | Say “we’re early, looking for design partners” if true | Imply customers, scale or results you can’t back up |
 | Check every fact; a person approves every AI draft | Let a model invent a number, a peer or a quote |
 
-## 7. Before you send: deliverability and compliance
+## 7. Fix deliverability and compliance before you send
 
 - **Infrastructure.** Secondary domains with SPF, DKIM and DMARC aligned. Warm inboxes 3–4 weeks, then 20–30 cold emails a day each at most. Bounces under 2%, spam complaints under 0.1% (Google’s ceiling is 0.3%).[[6]](#ref6) Tracking off.
 - **Enterprise filters.** Proofpoint and Mimecast are common at regulated firms. Short, link-free plain text gets through best; add phone and introductions.
 - **Law (not legal advice).** US CAN-SPAM: honest subject, postal address, opt-out honoured in 10 business days.[[7]](#ref7) Canada CASL: only published addresses, about the person’s role. UK: corporate addresses, with a legitimate interests assessment.[[8]](#ref8)
 
-## 8. Test and iterate
+## 8. Test one variable at a time and keep what works
 
-Test one variable at a time, 100–150 contacts per variant. After ~300 contacts, keep angles at 1.5%+ positive replies, rework 0.5–1.5%, drop the rest. Reuse buyers’ words in the next round.
+Test one variable at a time, 100–150 contacts per variant. After ~300 contacts, sort each angle by its positive reply rate:
+
+- 1.5%+: keep it.
+- 0.5–1.5%: rework it.
+- Below that: drop it.
+
+Reuse buyers’ words in the next round.
 
 The Problem line is where most emails fail. If you cannot write the buyer’s job in their words, start with the [Jobs to Be Done primer]({% post_url 2026-12-30-jobs-to-be-done-primer %}).
 
