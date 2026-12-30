@@ -128,6 +128,11 @@
     tbody + tbody {
       border-top: 1px solid $white-offset;
     }
+    @include media-breakpoint-down(md) {
+      display: block;
+      overflow-x: auto;
+      font-size: 15px;
+    }
   }
   blockquote {
     margin: 28px 0;
