@@ -4,6 +4,7 @@ title: "When Prototypes Are Faster Than PRDs"
 author: Pahulpreet Singh Kohli
 categories: [Product Management, AI, Engineering Culture]
 description: "One feature idea followed from a customer call through five working prototypes to the PRD written afterwards, and what a product person still does when building is nearly free."
+image: assets/images/heroes/when-prototypes-are-faster-than-prds.png
 comments: false
 ---
 

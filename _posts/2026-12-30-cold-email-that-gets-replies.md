@@ -4,6 +4,7 @@ title: "Cold Email That Gets Replies: A Writing Framework for B2B SaaS Outbound"
 author: Pahulpreet Singh Kohli
 categories: [Go-to-Market, Sales, B2B, Product Marketing]
 description: "Trigger, Problem, Proof, Offer: a cold-email framework built from 2025–2026 benchmark data. Fewer, sharper emails under 90 words that name a real trigger and offer something useful instead of a meeting."
+image: assets/images/heroes/cold-email-that-gets-replies.png
 comments: false
 ---
 

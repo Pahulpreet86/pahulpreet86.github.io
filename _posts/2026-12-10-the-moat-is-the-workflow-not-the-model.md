@@ -4,6 +4,7 @@ title: "The Moat Is the Workflow, Not the Model"
 author: Pahulpreet Singh Kohli
 categories: [Strategy, AI Products, Buy vs Build, Enterprise Architecture]
 description: "Following one enterprise through buying a support agent, from what the vendor has to learn on day one to what the buyer still owns when the contract ends, and why that flips the build-versus-buy question."
+image: assets/images/heroes/the-moat-is-the-workflow-not-the-model.png
 comments: false
 ---
 

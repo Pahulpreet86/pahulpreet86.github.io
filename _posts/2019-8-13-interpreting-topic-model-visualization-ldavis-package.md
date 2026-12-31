@@ -3,7 +3,7 @@ layout: post
 title:  "Interpreting Topic Model Visualization - LDAvis Package"
 author: Pahulpreet Singh Kohli
 categories: [ Topic Modeling, Latent Dirichlet Allocation, LDA, LDAvis, LDA Model Interpretation, NLP, Natural Language Processing] 
-image: assets/images/pyldavis.png
+image: assets/images/heroes/interpreting-topic-model-visualization-ldavis-package.png
 description: "Topic Modelling is used to extract topics from a collection of documents.The topics are fundamentally a cluster of similar words. This help in the understanding of hidden semantic structure between words of a large number of the extensive texts at an aggregate level."
 comments: false
 ---

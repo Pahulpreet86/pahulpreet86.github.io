@@ -4,6 +4,7 @@ title: "Serving Availability Scores Without a Scoring API"
 author: Pahulpreet Singh Kohli
 categories: [ML Systems, Architecture, Data Engineering, Case Study]
 description: "Notes on Instacart's real-time availability post: why model scores live in the product database, how a lazy refresh cut ingestion load by two-thirds, and how per-segment deltas move a threshold."
+image: assets/images/heroes/instacart-real-time-availability.png
 comments: false
 ---
 

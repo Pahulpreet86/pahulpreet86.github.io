@@ -3,8 +3,8 @@ layout: post
 title: "The Modular Enterprise Shift"
 author: Pahulpreet Singh Kohli
 categories: [Enterprise Architecture, AI, Data Governance]
-image: research/modular-enterprise-shift/modular-enterprise-hero.jpg
-image_alt: "A translucent conversational interface above swappable SaaS modules resting on a single enterprise-owned data foundation"
+image: assets/images/heroes/the-modular-enterprise-shift.png
+image_alt: "Three layers: a conversational interface on top, swappable modules in the middle, an enterprise-owned data foundation underneath"
 image_caption: "Top to bottom: one conversational interface · swappable SaaS tools and agents · the enterprise-owned data foundation that outlasts them all."
 description: "From Monolithic SaaS to an Enterprise-Owned, AI-Ready Architecture"
 comments: false

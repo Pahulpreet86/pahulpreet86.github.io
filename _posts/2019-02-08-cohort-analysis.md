@@ -3,7 +3,7 @@ layout: post
 title:  "Cohort Analysis in Python"
 author: Pahulpreet Singh Kohli
 categories: [Data Analytics, Cohort, Python] 
-image: assets/images/cohort.gif
+image: assets/images/heroes/cohort-analysis.png
 description: "Cohort Analysis is done by companies to get a better understanding of the behaviour of customers or users. Cohort refers to a group of people in a study that share some common characteristics such as the same date, week, month or year of acquisition by the company."
 comments: false
 ---

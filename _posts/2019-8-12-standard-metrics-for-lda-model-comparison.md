@@ -3,7 +3,7 @@ layout: post
 title:  "Standard Metrics for LDA Model Comparison"
 author: Pahulpreet Singh Kohli
 categories: [ Topic Modeling, Latent Dirichlet Allocation, LDA, NLP, Natural Language Processing] 
-image: assets/images/topic-metrics.jpeg
+image: assets/images/heroes/standard-metrics-for-lda-model-comparison.png
 description: "Topic Modelling is used to extract topics from a collection of documents.The topics are fundamentally a cluster of similar words. This help in the understanding of hidden semantic structure between words of a large number of the extensive texts at an aggregate level. Perplexity and Coherence Score are used as metrics for assessing the quality of the learned topics."
 comments: false
 ---

@@ -3,7 +3,7 @@ layout: post
 title:  "Deployment Framework - Static Machine Learning Model"
 author: Pahulpreet Singh Kohli
 categories: [Machine Learning, Deployment, Data Science] 
-image: assets/images/static_model_framework.png
+image: assets/images/heroes/deployment-framework-static-model.png
 description: "Static model is trained offline. That is, we train the model exactly once and then use that trained model for a while."
 comments: false
 redirect_from:

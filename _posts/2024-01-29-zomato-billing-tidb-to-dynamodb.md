@@ -4,6 +4,7 @@ title: "One Table for a Billing Platform"
 author: Pahulpreet Singh Kohli
 categories: [Data Modelling, DynamoDB, Architecture, Case Study]
 description: "Notes on Zomato's move of its billing platform from TiDB to DynamoDB, following one merchant's payout record through joined relational tables and then through a single table keyed by merchant, payout cycle and vertical."
+image: assets/images/heroes/zomato-billing-tidb-to-dynamodb.png
 comments: false
 ---
 

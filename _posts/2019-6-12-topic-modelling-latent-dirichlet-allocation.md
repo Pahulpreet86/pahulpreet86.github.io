@@ -3,7 +3,7 @@ layout: post
 title:  "Topic Modelling - Latent Dirichlet Allocation"
 author: Pahulpreet Singh Kohli
 categories: [ Topic Modeling, Latent Dirichlet Allocation, LDA, NLP, Natural Language Processing] 
-image: assets/images/topic-modelling.jpeg
+image: assets/images/heroes/topic-modelling-latent-dirichlet-allocation.png
 description: "Topic Modelling is used to extract topics from a collection of documents.The topics are fundamentally a cluster of similar words. This help in the understanding of hidden semantic structure between words of a large number of the extensive texts at an aggregate level."
 comments: false
 redirect_from:

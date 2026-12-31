@@ -3,7 +3,7 @@ layout: post
 title:  "Systematised Steps for the Chatbot Development"
 author: Pahulpreet Singh Kohli
 categories: [Chatbot, Chatbot Development, Marketing, Branding, Digital Strategy, Product Management]
-image: assets/images/chatbot.jpeg
+image: assets/images/heroes/systematised-steps-chatbot-development.png
 description: "Chatbots mimic natural language flow / dialogues for a conversation with a person. However, like any software project, chatbot go through a series of standard steps that guide the development of the bot and help to improve after the release."
 comments: false
 redirect_from:

@@ -4,6 +4,7 @@ title: "Jobs to Be Done: A Primer, and the Five Frameworks That Plug Into It"
 author: Pahulpreet Singh Kohli
 categories: [Product Management, Jobs to Be Done, Strategy, Go-to-Market]
 description: "What Jobs to Be Done is, how it is set up (the job, the eight-step job map, the four forces) and how to find the job, plus how Gartner's buying jobs, the Value Proposition Canvas, 5 Rings, Dunford's positioning and Kano fit around it."
+image: assets/images/heroes/jobs-to-be-done-primer.png
 comments: false
 ---
 

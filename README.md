@@ -21,6 +21,25 @@ legacy colour functions that the vendored Bootstrap 5.3 source still calls, so t
 The hero copy (greeting, tagline, bio paragraphs) lives under `hero:` in `_config.yml`. Social links come from
 `_data/social.json`. The Explore cards pull their counts from `site.posts`, `site.papers` and `site.books`.
 
+## Post cover images and metadata
+
+Every post has its own cover in `assets/images/heroes/<slug>.png`, drawn by code from the post title and
+categories (no image generators). After adding a post, run (needs `pip install pillow`):
+
+```
+python3 _tools/hero_covers.py
+```
+
+It creates covers only for posts that lack one and sets `image:` in their front matter. Pick or change a post's
+motif in `FAMILY_BY_SLUG` in that script. Before committing new images or PDFs, strip their metadata (EXIF, XMP,
+IPTC, C2PA content credentials, comments) and confirm nothing is left:
+
+```
+python3 _tools/strip_metadata.py && python3 _tools/strip_metadata.py --check
+```
+
+PDF stripping needs `pip install pikepdf`.
+
 ## Local preview
 
 Without Bundler, the vendored gems still work with the system Ruby:

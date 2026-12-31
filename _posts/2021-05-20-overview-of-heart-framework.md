@@ -3,7 +3,7 @@ layout: post
 title:  "Overview of HEART Framework"
 author: Pahulpreet Singh Kohli
 categories: [HEART Framework, Goals, SIgnal, Metrics, UX Design, Product Management, Product Strategies, Web Analytics, Web Applications]
-image: assets/images/heartframework.jpeg
+image: assets/images/heroes/overview-of-heart-framework.png
 description: "The HEART Framework was designed by Google to focus on only a few primary user metrics and to quantify those metrics to evaluate them critically."
 comments: false
 ---

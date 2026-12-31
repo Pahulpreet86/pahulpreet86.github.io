@@ -3,7 +3,7 @@ layout: post
 title:  "Automated Text Summarization : Introduction & Types"
 author: Pahulpreet Singh Kohli
 categories: [Automated Text Summarization, Extractive Summarization, Abstractive Summarization, NLU, Natural Language Understanding] 
-image: assets/images/textsummarization.jpeg
+image: assets/images/heroes/automated-text-summarization-introduction-and-types.png
 description: "Text Summarization is the process of reducing the original text 's size while retaining key information elements and the context."
 comments: false
 ---

@@ -4,6 +4,7 @@ title: "Why One Query Is Not Enough for RAG"
 author: Pahulpreet Singh Kohli
 categories: [LLM, RAG, Information Retrieval, Search]
 description: "RAG-Fusion rewrites a user's question into several queries, retrieves for each, and merges the ranked lists with reciprocal rank fusion. A tiny worked example shows why a consistently good document beats a one-off top hit."
+image: assets/images/heroes/rag-fusion-reciprocal-rank-fusion.png
 comments: false
 ---
 

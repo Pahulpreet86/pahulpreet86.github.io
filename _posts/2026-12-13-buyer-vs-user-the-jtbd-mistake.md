@@ -4,6 +4,7 @@ title: "Buyer vs User: The JTBD Mistake That Sinks Enterprise Products"
 author: Pahulpreet Singh Kohli
 categories: [Product Management, Jobs to Be Done, B2B, AI Products]
 description: "One AI data product with its buyer's job and its user's job written down separately, and why per-seat pricing hides the user's job while per-outcome pricing puts it on the invoice."
+image: assets/images/heroes/buyer-vs-user-the-jtbd-mistake.png
 comments: false
 ---
 

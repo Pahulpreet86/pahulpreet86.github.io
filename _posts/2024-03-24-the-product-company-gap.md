@@ -4,6 +4,7 @@ title: "The Product-Company Gap"
 author: Pahulpreet Singh Kohli
 categories: [Product Management, Strategy, Startups, Go-to-Market]
 description: "Notes on Chris Gardner's lecture on building a product that scales into a company, worked through one invented startup: product-market fit, product go-to-market fit, the 40/20/20 rule and the 4U, 3D and BLAC or White frameworks."
+image: assets/images/heroes/the-product-company-gap.png
 comments: false
 ---
 

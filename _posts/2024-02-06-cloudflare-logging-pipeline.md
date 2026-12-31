@@ -4,6 +4,7 @@ title: "Following One Log Line Through Cloudflare"
 author: Pahulpreet Singh Kohli
 categories: [Systems, Observability, Kafka, Case Study]
 description: "Notes on Cloudflare's logging pipeline post: one line from a service's stdout through journald, syslog-ng, two core data centers and Kafka to Elasticsearch or ClickHouse."
+image: assets/images/heroes/cloudflare-logging-pipeline.png
 comments: false
 ---
 

@@ -4,6 +4,7 @@ title: "Why Notion Left Snowflake for Its Own Data Lake"
 author: Pahulpreet Singh Kohli
 categories: [Data Engineering, Architecture, Data Lake, Case Study]
 description: "Notes on Notion's engineering post about moving from sharded Postgres to Snowflake to a Hudi data lake on S3, following one edited block through each design to see why an update-heavy workload broke the warehouse approach."
+image: assets/images/heroes/how-notion-rebuilt-its-data-lake.png
 comments: false
 ---
 

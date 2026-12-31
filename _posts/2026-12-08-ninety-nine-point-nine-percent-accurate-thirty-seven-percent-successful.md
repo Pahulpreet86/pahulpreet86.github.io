@@ -4,6 +4,7 @@ title: "99.9% Accurate, 37% Successful"
 author: Pahulpreet Singh Kohli
 categories: [Strategy, AI Agents, Enterprise Architecture, Data Governance]
 description: "Why an agent that is right 99.9% of the time fails most long workflows, traced through a 40-step invoice-reconciliation run to the one step where a missing definition turns a lookup into a guess."
+image: assets/images/heroes/ninety-nine-point-nine-percent-accurate-thirty-seven-percent-successful.png
 comments: false
 ---
 

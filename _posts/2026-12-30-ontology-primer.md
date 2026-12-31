@@ -4,6 +4,7 @@ title: "Ontology Primer: What It Is, How It Is Defined and Where It Lives"
 author: Pahulpreet Singh Kohli
 categories: [Engineering, Ontology, Knowledge Graphs, Data Governance]
 description: "An ontology is a formal, shared model of what a domain's data means. How it differs from a knowledge graph, the languages used to define it (RDF, RDFS, OWL, SKOS, SHACL), where it lives in an RDF store versus a property graph, and who uses one."
+image: assets/images/heroes/ontology-primer.png
 comments: false
 ---
 

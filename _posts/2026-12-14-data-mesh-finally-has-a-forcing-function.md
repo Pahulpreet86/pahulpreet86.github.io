@@ -4,6 +4,7 @@ title: "Data Mesh Finally Has a Forcing Function"
 author: Pahulpreet Singh Kohli
 categories: [Strategy, Data Mesh, Data Governance, AI Agents]
 description: "Data mesh had the right diagnosis in 2019 and no forcing function. Following one metric, revenue, through a dashboard reader and then an agent shows why the domain contract stops being optional the moment the consumer is a machine."
+image: assets/images/heroes/data-mesh-finally-has-a-forcing-function.png
 comments: false
 ---
 

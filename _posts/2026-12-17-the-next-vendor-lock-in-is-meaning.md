@@ -4,6 +4,7 @@ title: "The Next Vendor Lock-in Is Meaning"
 author: Pahulpreet Singh Kohli
 categories: [Engineering, Semantic Layer, Vendor Lock-in, Data Governance]
 description: "You can export your data from any vendor. Try exporting your definitions. Following one metric, active customer, through a BI tool switch shows where meaning gets locked in and what it takes for definitions to outlive the application."
+image: assets/images/heroes/the-next-vendor-lock-in-is-meaning.png
 comments: false
 ---
 

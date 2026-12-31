@@ -4,6 +4,7 @@ title: "Asking the Model to Check Its Own Answer"
 author: Pahulpreet Singh Kohli
 categories: [LLM, Hallucination, Prompting, AI]
 description: "Chain of Verification has the model draft an answer, write questions that would test it, answer those questions without seeing the draft, and then rewrite. One invented example shows where the hallucination gets caught."
+image: assets/images/heroes/chain-of-verification.png
 comments: false
 ---
 

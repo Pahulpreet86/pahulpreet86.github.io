@@ -3,7 +3,7 @@ layout: post
 title:  "Sentiment Analysis - Methods and Pre-Trained Models Review"
 author: Pahulpreet Singh Kohli
 categories: [ Sentiment Analysis, Text Blob, VADER, Flair, NLP, Natural Language Processing, Python] 
-image: assets/images/sentiment.jpeg
+image: assets/images/heroes/sentiment-analysis-methods-and-pre-trained-models-review.png
 description: "Sentiment Analysisis the process of identifying and categorizing opinions expressed in a piece of text to determine whether the attitude of the writer towards a specific subject, product, etc. is positive, negative or neutral."
 comments: false
 ---
